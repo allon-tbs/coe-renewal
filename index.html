@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>COE Renewal Loan — Meta Ads Campaign | Tembusu Financial Services</title>
+<title>Marketing Guidelines Glossary | Tembusu Financial Services</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Vollkorn:wght@400;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
 <style>
@@ -19,1016 +19,387 @@
     --border: #d6ece3;
     --muted: #6b7c74;
     --light-bg: #f4faf7;
-    --fb-blue: #1877F2;
-    --ig-grad: linear-gradient(45deg, #f09433, #e6683c, #dc2743, #cc2366, #bc1888);
   }
-  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
-  body { font-family: 'Inter', Arial, sans-serif; font-size: 13px; color: var(--charcoal); background: var(--white); line-height: 1.6; }
+
+  *, *::before, *::after {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+  }
+
+  body {
+    font-family: 'Inter', Arial, sans-serif;
+    font-size: 13px;
+    color: var(--charcoal);
+    background: var(--white);
+    line-height: 1.6;
+  }
 
   /* ── HEADER ── */
-  .doc-header { background: var(--grad-1); color: var(--white); padding: 48px 56px 44px; position: relative; overflow: hidden; }
-  .doc-header::after { content: ''; position: absolute; bottom: -1px; left: 0; right: 0; height: 4px; background: var(--yellow); }
-  .header-logo { height: 34px; margin-bottom: 28px; display: block; }
-  .header-tag { font-size: 11px; font-weight: 600; letter-spacing: 0.12em; text-transform: uppercase; color: var(--pale); margin-bottom: 10px; }
-  .header-title { font-family: 'Vollkorn', Georgia, serif; font-size: 30px; font-weight: 700; color: var(--white); line-height: 1.2; margin-bottom: 12px; max-width: 640px; }
-  .header-sub { font-size: 14px; color: rgba(255,255,255,0.75); max-width: 580px; line-height: 1.6; margin-bottom: 28px; }
-  .header-meta { display: flex; gap: 12px; flex-wrap: wrap; }
-  .meta-pill { background: rgba(255,255,255,0.12); border: 1px solid rgba(255,255,255,0.2); border-radius: 20px; padding: 5px 14px; font-size: 11.5px; color: rgba(255,255,255,0.85); }
+  .doc-header {
+    background: var(--grad-1);
+    color: var(--white);
+    padding: 48px 56px 44px;
+    position: relative;
+    overflow: hidden;
+    max-width: 940px;
+    margin: 0 auto;
+  }
+
+  .doc-header::after {
+    content: '';
+    position: absolute;
+    bottom: -1px;
+    left: 0;
+    right: 0;
+    height: 4px;
+    background: var(--yellow);
+  }
+
+  .header-logo {
+    height: 34px;
+    margin-bottom: 28px;
+    display: block;
+    font-weight: 600;
+    font-size: 14px;
+    letter-spacing: 0.05em;
+  }
+
+  .header-tag {
+    font-size: 11px;
+    font-weight: 600;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    color: var(--pale);
+    margin-bottom: 10px;
+  }
+
+  .header-title {
+    font-family: 'Vollkorn', Georgia, serif;
+    font-size: 36px;
+    font-weight: 700;
+    color: var(--white);
+    line-height: 1.2;
+    margin-bottom: 12px;
+    max-width: 640px;
+  }
+
+  .header-sub {
+    font-size: 14px;
+    color: rgba(255,255,255,0.80);
+    max-width: 640px;
+    line-height: 1.6;
+    margin-bottom: 28px;
+  }
+
+  .header-meta {
+    display: flex;
+    gap: 12px;
+    flex-wrap: wrap;
+  }
+
+  .meta-pill {
+    background: rgba(255,255,255,0.12);
+    border: 1px solid rgba(255,255,255,0.2);
+    border-radius: 20px;
+    padding: 6px 14px;
+    font-size: 11.5px;
+    color: rgba(255,255,255,0.85);
+  }
 
   /* ── LAYOUT ── */
-  .doc-body { max-width: 940px; margin: 0 auto; padding: 0 40px 80px; }
+  .doc-body {
+    max-width: 940px;
+    margin: 0 auto;
+    padding: 0 40px 80px;
+  }
 
-  /* ── TOC ── */
-  .toc { background: var(--beige); border-left: 4px solid var(--emerald); padding: 24px 28px; margin: 40px 0 48px; border-radius: 0 8px 8px 0; }
-  .toc-title { font-family: 'Vollkorn', serif; font-size: 14px; font-weight: 600; color: var(--emerald); margin-bottom: 12px; }
-  .toc-list { list-style: none; display: grid; grid-template-columns: 1fr 1fr; gap: 5px 28px; }
-  .toc-list li a { color: var(--charcoal); text-decoration: none; font-size: 12.5px; display: flex; align-items: center; gap: 8px; }
-  .toc-list li a:hover { color: var(--emerald); }
-  .toc-num { font-size: 10px; font-weight: 600; color: var(--emerald); background: rgba(0,90,61,0.1); border-radius: 50%; width: 18px; height: 18px; display: inline-flex; align-items: center; justify-content: center; flex-shrink: 0; }
+  /* ── INTRO ── */
+  .intro-section {
+    margin: 56px 0 48px;
+    padding: 32px;
+    background: var(--light-bg);
+    border-radius: 8px;
+    border-left: 4px solid var(--emerald);
+  }
 
-  /* ── SECTIONS ── */
-  .section { margin-bottom: 56px; scroll-margin-top: 24px; }
-  .section-eyebrow { font-size: 11px; font-weight: 600; letter-spacing: 0.1em; text-transform: uppercase; color: var(--emerald); margin-bottom: 6px; }
-  .section-title { font-family: 'Vollkorn', Georgia, serif; font-size: 24px; font-weight: 700; color: var(--charcoal); margin-bottom: 8px; line-height: 1.25; }
-  .section-intro { font-size: 13.5px; color: var(--muted); max-width: 700px; line-height: 1.65; margin-bottom: 28px; }
-  .section-divider { border: none; border-top: 1px solid var(--border); margin-bottom: 32px; }
+  .intro-section h2 {
+    font-family: 'Vollkorn', serif;
+    font-size: 18px;
+    font-weight: 600;
+    color: var(--emerald);
+    margin-bottom: 12px;
+  }
 
-  /* ── METRICS ROW ── */
-  .metrics-row { display: grid; grid-template-columns: repeat(4, 1fr); gap: 14px; margin-bottom: 32px; }
-  .metric-card { background: var(--light-bg); border: 1px solid var(--border); border-radius: 10px; padding: 16px 18px; border-top: 3px solid var(--emerald); }
-  .metric-label { font-size: 10.5px; font-weight: 600; text-transform: uppercase; letter-spacing: 0.07em; color: var(--muted); margin-bottom: 5px; }
-  .metric-value { font-family: 'Vollkorn', serif; font-size: 22px; font-weight: 700; color: var(--emerald); line-height: 1; margin-bottom: 3px; }
-  .metric-note { font-size: 11px; color: var(--muted); line-height: 1.4; }
+  .intro-section p {
+    font-size: 13px;
+    line-height: 1.7;
+    color: var(--charcoal);
+  }
 
-  /* ── STRATEGY TABLE ── */
-  .strat-table { width: 100%; border-collapse: collapse; margin-bottom: 24px; font-size: 13px; }
-  .strat-table th { background: var(--emerald); color: var(--white); font-size: 11.5px; font-weight: 600; text-align: left; padding: 10px 14px; letter-spacing: 0.04em; }
-  .strat-table td { padding: 11px 14px; border-bottom: 1px solid var(--border); vertical-align: top; line-height: 1.5; color: #4a5a53; }
-  .strat-table tr:last-child td { border-bottom: none; }
-  .strat-table tr:nth-child(even) td { background: var(--light-bg); }
-  .strat-table td:first-child { font-weight: 500; color: var(--charcoal); white-space: nowrap; }
+  /* ── DOCUMENTS GRID ── */
+  .documents-section {
+    margin: 56px 0 48px;
+  }
 
-  /* ── BUDGET TABLE ── */
-  .budget-table { width: 100%; border-collapse: collapse; margin-bottom: 20px; font-size: 13px; }
-  .budget-table th { background: var(--bottle); color: var(--white); font-size: 11.5px; font-weight: 600; text-align: left; padding: 10px 14px; }
-  .budget-table td { padding: 11px 14px; border-bottom: 1px solid var(--border); vertical-align: top; line-height: 1.5; }
-  .budget-table tr:last-child td { border-bottom: none; }
-  .budget-table tr:nth-child(even) td { background: var(--light-bg); }
-  .budget-total td { background: var(--beige) !important; font-weight: 600; color: var(--charcoal); border-top: 2px solid var(--emerald); }
+  .section-title {
+    font-family: 'Vollkorn', serif;
+    font-size: 22px;
+    font-weight: 700;
+    color: var(--bottle);
+    margin-bottom: 28px;
+    padding-bottom: 12px;
+    border-bottom: 2px solid var(--border);
+  }
 
-  /* ── AD CONCEPT WRAPPER ── */
-  .concept-wrapper { border: 1px solid var(--border); border-radius: 14px; overflow: hidden; margin-bottom: 40px; }
-  .concept-header { background: var(--grad-1); padding: 22px 28px; display: flex; justify-content: space-between; align-items: flex-start; }
-  .concept-badge { background: var(--yellow); color: var(--bottle); font-size: 10px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.08em; padding: 4px 10px; border-radius: 20px; white-space: nowrap; margin-top: 2px; }
-  .concept-header-text .concept-num { font-size: 11px; font-weight: 600; color: var(--pale); letter-spacing: 0.1em; text-transform: uppercase; margin-bottom: 4px; }
-  .concept-header-text .concept-title { font-family: 'Vollkorn', serif; font-size: 20px; color: var(--white); font-weight: 700; line-height: 1.2; margin-bottom: 6px; }
-  .concept-header-text .concept-tagline { font-size: 12.5px; color: rgba(255,255,255,0.7); line-height: 1.5; max-width: 500px; }
-  .concept-body { padding: 28px; }
+  .docs-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 24px;
+    margin-bottom: 48px;
+  }
 
-  /* ── PSYCHOLOGY RATIONALE ── */
-  .psych-bar { background: var(--beige); border-left: 4px solid var(--emerald); border-radius: 0 8px 8px 0; padding: 14px 18px; margin-bottom: 24px; }
-  .psych-bar-label { font-size: 10.5px; font-weight: 600; text-transform: uppercase; letter-spacing: 0.08em; color: var(--emerald); margin-bottom: 6px; }
-  .psych-bar-text { font-size: 13px; color: var(--charcoal); line-height: 1.6; }
-  .tags { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 8px; }
-  .tag { font-size: 11px; font-weight: 500; padding: 3px 8px; border-radius: 20px; }
-  .tag-green  { background: #d6f0e4; color: #0a5c30; }
-  .tag-amber  { background: #fdefd4; color: #7a4a00; }
-  .tag-red    { background: #fde0e0; color: #7a1515; }
-  .tag-blue   { background: #dceffe; color: #0a3e74; }
+  .doc-card {
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    padding: 32px;
+    background: var(--white);
+    transition: all 0.3s ease;
+    text-decoration: none;
+    color: inherit;
+    display: flex;
+    flex-direction: column;
+  }
 
-  /* ── AD PREVIEW PANELS ── */
-  .ad-panels { display: grid; gap: 20px; }
-  .ad-panels-2col { grid-template-columns: 1fr 1fr; }
-  .ad-panel { border: 1px solid var(--border); border-radius: 12px; overflow: hidden; background: var(--white); }
-  .ad-panel-label { background: var(--emerald); color: var(--white); font-size: 11px; font-weight: 600; padding: 7px 14px; text-transform: uppercase; letter-spacing: 0.07em; display: flex; justify-content: space-between; align-items: center; }
-  .platform-badges { display: flex; gap: 6px; }
-  .badge-fb { background: var(--fb-blue); color: white; font-size: 9.5px; font-weight: 600; padding: 2px 8px; border-radius: 10px; }
-  .badge-ig { background: linear-gradient(90deg, #e6683c, #cc2366); color: white; font-size: 9.5px; font-weight: 600; padding: 2px 8px; border-radius: 10px; }
+  .doc-card:hover {
+    border-color: var(--emerald);
+    box-shadow: 0 8px 24px rgba(0, 90, 61, 0.12);
+    transform: translateY(-2px);
+  }
 
-  /* ── CAROUSEL MOCK ── */
-  .carousel-container { padding: 16px; }
-  .carousel-header { display: flex; align-items: center; gap: 10px; margin-bottom: 12px; padding-bottom: 12px; border-bottom: 1px solid var(--border); }
-  .mock-avatar { width: 36px; height: 36px; border-radius: 50%; background: var(--emerald); display: flex; align-items: center; justify-content: center; flex-shrink: 0; }
-  .mock-avatar img { width: 22px; height: 22px; object-fit: contain; filter: brightness(10); }
-  .mock-acct-name { font-size: 13px; font-weight: 600; color: var(--charcoal); }
-  .mock-sponsored { font-size: 11px; color: var(--muted); }
-  .primary-text-preview { font-size: 13px; color: var(--charcoal); line-height: 1.55; margin-bottom: 12px; }
-  .primary-text-preview .truncated { color: var(--muted); font-size: 12px; }
+  .doc-card-icon {
+    width: 48px;
+    height: 48px;
+    background: linear-gradient(135deg, rgba(0, 90, 61, 0.1), rgba(185, 228, 212, 0.1));
+    border-radius: 8px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 24px;
+    margin-bottom: 16px;
+  }
 
-  .carousel-slides { display: flex; gap: 10px; overflow-x: auto; padding-bottom: 6px; scroll-snap-type: x mandatory; }
-  .carousel-slides::-webkit-scrollbar { height: 4px; }
-  .carousel-slides::-webkit-scrollbar-thumb { background: var(--border); border-radius: 4px; }
-  .carousel-card { min-width: 190px; border: 1px solid var(--border); border-radius: 8px; overflow: hidden; flex-shrink: 0; scroll-snap-align: start; background: var(--white); }
-  .carousel-visual { height: 130px; display: flex; align-items: center; justify-content: center; padding: 14px; position: relative; font-size: 12px; font-weight: 500; }
-  .cv-1 { background: linear-gradient(135deg, #063222, #005a3d); color: var(--white); }
-  .cv-2 { background: #f4faf7; color: var(--emerald); }
-  .cv-3 { background: linear-gradient(135deg, #005a3d, #0a7a55); color: var(--white); }
-  .cv-4 { background: #fdf8ee; color: var(--charcoal); }
-  .cv-5 { background: linear-gradient(135deg, #063222, #005a3d); color: var(--white); }
-  .carousel-card-foot { padding: 10px 12px; background: var(--white); border-top: 1px solid var(--border); }
-  .carousel-card-headline { font-size: 12.5px; font-weight: 600; color: var(--charcoal); margin-bottom: 2px; line-height: 1.3; }
-  .carousel-card-desc { font-size: 11px; color: var(--muted); line-height: 1.4; }
-  .carousel-cta-row { display: flex; gap: 8px; margin-top: 12px; }
-  .mock-cta-btn { flex: 1; background: var(--emerald); color: var(--white); border: none; border-radius: 6px; padding: 9px 12px; font-size: 12.5px; font-weight: 600; cursor: pointer; font-family: 'Inter', sans-serif; text-align: center; }
-  .mock-url { font-size: 11px; color: var(--muted); margin-top: 6px; }
+  .doc-card h3 {
+    font-family: 'Vollkorn', serif;
+    font-size: 16px;
+    font-weight: 600;
+    color: var(--emerald);
+    margin-bottom: 8px;
+  }
 
-  /* ── STATIC AD MOCK ── */
-  .static-ad-container { padding: 16px; }
-  .static-visual { border-radius: 8px; overflow: hidden; margin-bottom: 12px; position: relative; }
-  .static-img-placeholder { height: 220px; display: flex; align-items: center; justify-content: center; padding: 24px; flex-direction: column; gap: 10px; text-align: center; position: relative; }
-  .static-text-overlay { position: relative; z-index: 2; }
-  .static-img-headline { font-family: 'Vollkorn', serif; font-size: 20px; font-weight: 700; color: var(--white); line-height: 1.2; text-shadow: 0 1px 4px rgba(0,0,0,0.3); }
-  .static-img-sub { font-size: 13px; color: rgba(255,255,255,0.9); line-height: 1.4; }
-  .static-img-tag { background: var(--yellow); color: var(--bottle); font-size: 11px; font-weight: 700; padding: 4px 12px; border-radius: 20px; display: inline-block; }
-  .static-meta-row { display: flex; align-items: center; justify-content: space-between; gap: 10px; }
-  .static-headline-text { font-size: 14px; font-weight: 600; color: var(--charcoal); line-height: 1.3; flex: 1; }
-  .static-cta { background: var(--emerald); color: var(--white); border: none; border-radius: 6px; padding: 9px 16px; font-size: 12px; font-weight: 600; cursor: pointer; font-family: 'Inter', sans-serif; white-space: nowrap; }
+  .doc-card-desc {
+    font-size: 13px;
+    color: var(--muted);
+    line-height: 1.7;
+    margin-bottom: 16px;
+    flex-grow: 1;
+  }
 
-  /* Color themes for static ads */
-  .bg-emerald-dark { background: linear-gradient(135deg, #063222, #005a3d); }
-  .bg-emerald-bold { background: linear-gradient(160deg, #005a3d 0%, #0a7a55 60%, #0d9165 100%); }
-  .bg-warm { background: linear-gradient(135deg, #1a3a2a, #005a3d); }
+  .doc-card-link {
+    color: var(--emerald);
+    font-weight: 500;
+    font-size: 12px;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+  }
 
-  /* ── COPY SPEC ── */
-  .copy-spec { margin-top: 20px; }
-  .copy-spec-title { font-family: 'Vollkorn', serif; font-size: 15px; font-weight: 600; color: var(--charcoal); margin-bottom: 14px; padding-bottom: 8px; border-bottom: 1px solid var(--border); }
-  .copy-field { margin-bottom: 14px; }
-  .copy-field-label { font-size: 10.5px; font-weight: 600; text-transform: uppercase; letter-spacing: 0.08em; color: var(--emerald); margin-bottom: 5px; display: flex; align-items: center; gap: 8px; }
-  .char-count { font-size: 10px; font-weight: 400; color: var(--muted); text-transform: none; letter-spacing: 0; }
-  .copy-value { font-size: 13px; color: var(--charcoal); background: var(--light-bg); border: 1px solid var(--border); border-radius: 6px; padding: 10px 13px; line-height: 1.55; }
-  .copy-value.headline-style { font-weight: 600; font-size: 13.5px; }
-  .copy-note { font-size: 11.5px; color: var(--muted); margin-top: 4px; font-style: italic; }
+  .doc-card-link::after {
+    content: '→';
+    transition: transform 0.2s;
+  }
 
-  /* Carousel slide specs */
-  .slide-spec-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; margin-top: 14px; }
-  .slide-spec-card { border: 1px solid var(--border); border-radius: 8px; overflow: hidden; }
-  .slide-spec-header { background: var(--emerald); color: var(--white); font-size: 11px; font-weight: 600; padding: 6px 12px; }
-  .slide-spec-body { padding: 10px 12px; }
-  .slide-field { margin-bottom: 8px; }
-  .slide-field:last-child { margin-bottom: 0; }
-  .slide-field-label { font-size: 10px; font-weight: 600; color: var(--muted); text-transform: uppercase; letter-spacing: 0.06em; margin-bottom: 3px; }
-  .slide-field-val { font-size: 12.5px; color: var(--charcoal); line-height: 1.4; }
+  .doc-card:hover .doc-card-link::after {
+    transform: translateX(4px);
+  }
 
-  /* ── TARGETING SPEC ── */
-  .targeting-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; margin-top: 14px; }
-  .targeting-card { background: var(--light-bg); border: 1px solid var(--border); border-radius: 8px; padding: 14px 16px; }
-  .targeting-label { font-size: 10.5px; font-weight: 600; text-transform: uppercase; letter-spacing: 0.07em; color: var(--emerald); margin-bottom: 8px; }
-  .targeting-list { list-style: none; }
-  .targeting-list li { font-size: 12.5px; color: #4a5a53; padding: 3px 0; display: flex; align-items: flex-start; gap: 7px; line-height: 1.4; }
-  .targeting-list li::before { content: '→'; color: var(--emerald); font-size: 11px; margin-top: 1px; flex-shrink: 0; }
+  /* ── GLOSSARY SECTION ── */
+  .glossary-section {
+    margin: 56px 0;
+  }
 
-  /* ── COMPLIANCE BOX ── */
-  .compliance-box { background: #fef8e3; border: 1px solid #f0d060; border-radius: 8px; padding: 14px 18px; margin-top: 16px; }
-  .compliance-label { font-size: 10.5px; font-weight: 600; text-transform: uppercase; letter-spacing: 0.07em; color: #7a5800; margin-bottom: 6px; }
-  .compliance-text { font-size: 12.5px; color: #5a4200; line-height: 1.6; }
+  .glossary-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+  }
 
-  /* ── CALLOUT ── */
-  .callout { background: var(--light-bg); border: 1px solid var(--border); border-left: 4px solid var(--emerald); border-radius: 0 10px 10px 0; padding: 16px 20px; margin: 24px 0; }
-  .callout-label { font-size: 10.5px; font-weight: 600; text-transform: uppercase; letter-spacing: 0.08em; color: var(--emerald); margin-bottom: 6px; }
-  .callout-text { font-size: 13px; color: var(--charcoal); line-height: 1.65; }
+  .glossary-item {
+    padding: 20px;
+    background: var(--light-bg);
+    border-radius: 6px;
+    border-left: 3px solid var(--pale);
+  }
 
-  /* ── VISUAL DIRECTION ── */
-  .visual-direction { background: var(--white); border: 1px solid var(--border); border-radius: 10px; padding: 18px 22px; margin-top: 20px; }
-  .visual-direction-title { font-size: 13px; font-weight: 600; color: var(--charcoal); margin-bottom: 12px; padding-bottom: 8px; border-bottom: 1px solid var(--border); }
-  .visual-item { display: flex; gap: 10px; margin-bottom: 8px; font-size: 13px; color: #4a5a53; line-height: 1.5; }
-  .visual-item:last-child { margin-bottom: 0; }
-  .visual-dot { width: 8px; height: 8px; border-radius: 50%; background: var(--emerald); flex-shrink: 0; margin-top: 5px; }
+  .glossary-term {
+    font-family: 'Vollkorn', serif;
+    font-size: 14px;
+    font-weight: 600;
+    color: var(--emerald);
+    margin-bottom: 6px;
+  }
 
-  /* ── A/B TEST NOTE ── */
-  .ab-note { background: var(--beige); border-radius: 8px; padding: 14px 18px; margin-top: 20px; }
-  .ab-note-label { font-size: 10.5px; font-weight: 600; text-transform: uppercase; letter-spacing: 0.07em; color: var(--muted); margin-bottom: 6px; }
-  .ab-note-text { font-size: 12.5px; color: var(--charcoal); line-height: 1.6; }
-
-  /* ── AUDIENCE SECTION ── */
-  .audience-section { margin-bottom: 32px; }
-  .audience-group-label { font-size: 11px; font-weight: 600; text-transform: uppercase; letter-spacing: 0.08em; color: var(--muted); margin-bottom: 12px; padding-bottom: 6px; border-bottom: 1px solid var(--border); }
+  .glossary-def {
+    font-size: 12.5px;
+    color: var(--muted);
+    line-height: 1.6;
+  }
 
   /* ── FOOTER ── */
-  .doc-footer { background: var(--bottle); color: rgba(255,255,255,0.6); padding: 24px 56px; display: flex; justify-content: space-between; align-items: center; font-size: 11.5px; margin-top: 60px; flex-wrap: wrap; gap: 12px; }
-  .footer-logo { height: 20px; opacity: 0.65; }
+  .doc-footer {
+    margin-top: 80px;
+    padding: 32px 0;
+    border-top: 1px solid var(--border);
+    text-align: center;
+    color: var(--muted);
+    font-size: 12px;
+  }
 
-  /* ── CAROUSEL VISUAL CONTENT ── */
-  .cv-big-num { font-family: 'Vollkorn', serif; font-size: 32px; font-weight: 700; line-height: 1; }
-  .cv-label { font-size: 11px; opacity: 0.85; margin-top: 3px; }
-  .cv-icon { font-size: 28px; margin-bottom: 4px; }
-  .cv-text-main { font-family: 'Vollkorn', serif; font-size: 14px; font-weight: 700; line-height: 1.25; }
-  .cv-text-sub { font-size: 10px; opacity: 0.8; margin-top: 4px; }
+  .doc-footer a {
+    color: var(--emerald);
+    text-decoration: none;
+  }
 
-  @media print {
-    .doc-header, .concept-header, .ad-panel-label, .budget-table th, .strat-table th { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
-    body { font-size: 11px; }
-    .concept-wrapper { page-break-inside: avoid; }
+  .doc-footer a:hover {
+    text-decoration: underline;
+  }
+
+  /* ── RESPONSIVE ── */
+  @media (max-width: 768px) {
+    .docs-grid {
+      grid-template-columns: 1fr;
+    }
+
+    .glossary-grid {
+      grid-template-columns: 1fr;
+    }
+
+    .header-title {
+      font-size: 28px;
+    }
+
+    .doc-body {
+      padding: 0 24px 56px;
+    }
+
+    .doc-header {
+      padding: 36px 24px 32px;
+    }
   }
 </style>
 </head>
 <body>
 
-<!-- HEADER -->
 <header class="doc-header">
-  <img src="/mnt/project/TembusuLogoLandscapeWhite.png" alt="Tembusu Financial Services" class="header-logo">
-  <div class="header-tag">Meta Ads Campaign Brief</div>
-  <h1 class="header-title">COE Renewal Loan — Meta Ad Campaign</h1>
-  <p class="header-sub">Three ad concepts built on the COE Renewal Psychology Playbook: 1 carousel ad and 2 static image ad variants, with full copy specs, targeting strategy, and budget allocation for a $2,000/month campaign.</p>
+  <div class="header-logo">Tembusu Financial Services</div>
+  <div class="header-tag">Documentation</div>
+  <h1 class="header-title">Marketing Guidelines</h1>
+  <p class="header-sub">Comprehensive resources for developing effective marketing campaigns and understanding key strategies for COE Renewal Loan products.</p>
   <div class="header-meta">
-    <span class="meta-pill">April 2026</span>
-    <span class="meta-pill">Meta — Facebook &amp; Instagram</span>
-    <span class="meta-pill">$2,000/month budget</span>
-    <span class="meta-pill">3 Ad Concepts</span>
-    <span class="meta-pill">MinLaw Compliant</span>
+    <span class="meta-pill">2 Documents</span>
+    <span class="meta-pill">Best Practices Included</span>
+    <span class="meta-pill">Latest Version</span>
   </div>
 </header>
 
-<div class="doc-body">
+<main class="doc-body">
 
-  <!-- TOC -->
-  <nav class="toc">
-    <div class="toc-title">Contents</div>
-    <ul class="toc-list">
-      <li><a href="#strategy"><span class="toc-num">1</span>Campaign strategy &amp; structure</a></li>
-      <li><a href="#budget"><span class="toc-num">2</span>Budget allocation</a></li>
-      <li><a href="#targeting"><span class="toc-num">3</span>Audience targeting</a></li>
-      <li><a href="#concept-a"><span class="toc-num">4</span>Concept A — Carousel: "The Real Cost of Renewal"</a></li>
-      <li><a href="#concept-b"><span class="toc-num">5</span>Concept B — Static: "Don't Lose Your Car"</a></li>
-      <li><a href="#concept-c"><span class="toc-num">6</span>Concept C — Static: "Keep Driving for Less"</a></li>
-      <li><a href="#compliance"><span class="toc-num">7</span>MinLaw compliance notes</a></li>
-    </ul>
-  </nav>
+  <!-- INTRO SECTION -->
+  <section class="intro-section">
+    <h2>What's Inside</h2>
+    <p>This repository contains essential marketing guidelines and resources for the COE Renewal Loan campaign. Each document provides actionable frameworks, psychological principles, and practical campaign strategies to maximize campaign performance and customer engagement.</p>
+  </section>
 
+  <!-- DOCUMENTS SECTION -->
+  <section class="documents-section">
+    <h2 class="section-title">Documentation</h2>
 
-  <!-- ══ SECTION 1: STRATEGY ══ -->
-  <section class="section" id="strategy">
-    <div class="section-eyebrow">Section 1</div>
-    <h2 class="section-title">Campaign Strategy &amp; Structure</h2>
-    <p class="section-intro">A single focused campaign targeting Singapore car owners approaching COE expiry. Two campaign objectives run in parallel — lead generation for warm audiences and reach/awareness for cold audiences — with creative mapped to distinct buyer psychology states.</p>
-    <hr class="section-divider">
+    <div class="docs-grid">
 
-    <div class="metrics-row">
-      <div class="metric-card">
-        <div class="metric-label">Monthly Budget</div>
-        <div class="metric-value">$2,000</div>
-        <div class="metric-note">SGD · Facebook &amp; Instagram placements</div>
-      </div>
-      <div class="metric-card">
-        <div class="metric-label">Primary Objective</div>
-        <div class="metric-value">Leads</div>
-        <div class="metric-note">WhatsApp enquiries as conversion event</div>
-      </div>
-      <div class="metric-card">
-        <div class="metric-label">Ad Concepts</div>
-        <div class="metric-value">3</div>
-        <div class="metric-note">1 carousel · 2 static image variants</div>
-      </div>
-      <div class="metric-card">
-        <div class="metric-label">Target Audience</div>
-        <div class="metric-value">SG</div>
-        <div class="metric-note">Car owners, 30–65, approaching COE expiry</div>
-      </div>
-    </div>
+      <a href="campaign.html" class="doc-card">
+        <div class="doc-card-icon">📊</div>
+        <h3>Meta Ads Campaign</h3>
+        <p class="doc-card-desc">Strategic framework and implementation guide for Meta Ads (Facebook & Instagram) campaigns. Includes audience targeting, creative strategies, and performance optimization techniques.</p>
+        <span class="doc-card-link">View Guide</span>
+      </a>
 
-    <table class="strat-table">
-      <thead>
-        <tr>
-          <th>Campaign element</th>
-          <th>Decision</th>
-          <th>Rationale from psychology playbook</th>
-        </tr>
-      </thead>
-      <tbody>
-        <tr>
-          <td>Primary CTA</td>
-          <td>WhatsApp "Send Message"</td>
-          <td>Lowest activation energy — a WhatsApp tap feels less committal than a form. Aligns with BJ Fogg model: make the desired behaviour trivially easy.</td>
-        </tr>
-        <tr>
-          <td>Copy angle priority</td>
-          <td>Loss framing first, cost reframe second</td>
-          <td>Loss aversion is the highest-leverage trigger. Lead with fear of losing the car, then neutralise cost anxiety through monthly instalment framing.</td>
-        </tr>
-        <tr>
-          <td>Anchor price reference</td>
-          <td>$200k+ new car cost</td>
-          <td>Anchoring against new car prices makes PQP feel rational by contrast — core anchoring effect application from the playbook.</td>
-        </tr>
-        <tr>
-          <td>Ad formats</td>
-          <td>Carousel (education) + Static x2 (interruption)</td>
-          <td>Carousel for the Uncertain Researcher persona (needs guidance); static for the Loyal Owner and Deadline Rusher (emotional pattern interrupt works best).</td>
-        </tr>
-        <tr>
-          <td>Social proof element</td>
-          <td>2,000+ loans funded</td>
-          <td>Bandwagon effect — volume normalises the behaviour. Especially important for a high-value loan decision where unfamiliarity with the lender is a risk.</td>
-        </tr>
-        <tr>
-          <td>Interest rate mention</td>
-          <td>Yes — "from 2.58% p.a." with disclaimer</td>
-          <td>This is a genuine lowest-in-market claim and a direct trust signal. Framed as a competitive differentiator, not a promise. Rate is stated with "from" qualifier and standard disclaimer.</td>
-        </tr>
-      </tbody>
-    </table>
+      <a href="playbook.html" class="doc-card">
+        <div class="doc-card-icon">🧠</div>
+        <h3>Marketing Psychology Playbook</h3>
+        <p class="doc-card-desc">Behavioral science and psychological principles applied to marketing. Explore mental models, cognitive biases, and persuasion techniques to enhance campaign effectiveness.</p>
+        <span class="doc-card-link">View Guide</span>
+      </a>
 
-    <div class="callout">
-      <div class="callout-label">Campaign naming convention</div>
-      <div class="callout-text">
-        <strong>Campaign:</strong> META_Lead_COE-Renewal_SG_Apr2026<br>
-        <strong>Ad Set A (Static):</strong> META_Lead_COE-Renewal_Cold-Broad_Static-LossFrame_Apr2026<br>
-        <strong>Ad Set B (Carousel):</strong> META_Lead_COE-Renewal_Warm-CarOwners_Carousel_Apr2026<br>
-        <strong>Ad Set C (Static-2):</strong> META_Lead_COE-Renewal_Cold-Broad_Static-CostReframe_Apr2026
-      </div>
     </div>
   </section>
 
+  <!-- GLOSSARY SECTION -->
+  <section class="glossary-section">
+    <h2 class="section-title">Key Terms</h2>
 
-  <!-- ══ SECTION 2: BUDGET ══ -->
-  <section class="section" id="budget">
-    <div class="section-eyebrow">Section 2</div>
-    <h2 class="section-title">Budget Allocation</h2>
-    <p class="section-intro">$2,000/month split across two ad sets using a 65/35 cold/warm split — a larger cold set (Set A, $1,300) carrying all three creatives for Meta to optimise, and a warm retargeting set (Set B, $700) running the carousel exclusively.</p>
-    <hr class="section-divider">
+    <div class="glossary-grid">
 
-    <table class="budget-table">
-      <thead>
-        <tr>
-          <th>Ad set</th>
-          <th>Format</th>
-          <th>Audience</th>
-          <th>Monthly budget</th>
-          <th>Daily spend</th>
-          <th>Strategic purpose</th>
-        </tr>
-      </thead>
-      <tbody>
-        <tr>
-          <td><strong>Set A — Cold</strong></td>
-          <td>Static 1 + Static 2 + Carousel</td>
-          <td>Cold: broad car owner interests</td>
-          <td><strong>$1,300</strong></td>
-          <td>~$43/day</td>
-          <td>All three creatives run together, letting Meta optimise delivery toward the best-performing ad. Cold audiences are larger and need more spend to generate sufficient learning data for the algorithm.</td>
-        </tr>
-        <tr>
-          <td><strong>Set B — Warm</strong></td>
-          <td>Carousel only (5 cards)</td>
-          <td>Warm: retargeting + lookalike</td>
-          <td><strong>$700</strong></td>
-          <td>~$23/day</td>
-          <td>Nurture consideration-stage buyers already familiar with TBS. Carousel as the exclusive format here acts as a deliberate "second touchpoint" — deeper and more educational than what they may have seen in Set A.</td>
-        </tr>
-        <tr class="budget-total">
-          <td><strong>Total</strong></td>
-          <td>—</td>
-          <td>—</td>
-          <td><strong>$2,000</strong></td>
-          <td>~$66/day</td>
-          <td>If your warm audience is small (under ~5,000), consider shifting to a $500/$1,500 warm/cold split to avoid over-saturating warm contacts. Do not increase budgets by more than 20–30% at a time.</td>
-        </tr>
-      </tbody>
-    </table>
+      <div class="glossary-item">
+        <div class="glossary-term">Campaign Strategy</div>
+        <div class="glossary-def">A comprehensive plan outlining objectives, target audience, messaging, media channels, budget allocation, and success metrics.</div>
+      </div>
 
-    <div class="callout">
-      <div class="callout-label">Optimisation note — week 4 review</div>
-      <div class="callout-text">Within Set A, Meta will automatically favour the best-performing creative. Review the creative-level breakdown at week 4 to see which ad is driving the most WhatsApp enquiries — use this to inform future creative production. Watch-out: the carousel runs in both ad sets, so ensure Set B's warm audience is explicitly excluded from Set A to prevent the same person seeing the carousel in both contexts.</div>
+      <div class="glossary-item">
+        <div class="glossary-term">Audience Targeting</div>
+        <div class="glossary-def">The process of identifying and reaching specific demographic, behavioral, and psychographic segments most likely to convert.</div>
+      </div>
+
+      <div class="glossary-item">
+        <div class="glossary-term">Creative Assets</div>
+        <div class="glossary-def">Visual and copy elements including images, videos, headlines, and body copy designed to engage and persuade the target audience.</div>
+      </div>
+
+      <div class="glossary-item">
+        <div class="glossary-term">Conversion Optimization</div>
+        <div class="glossary-def">Testing and refining campaign elements to improve the percentage of users who complete desired actions.</div>
+      </div>
+
+      <div class="glossary-item">
+        <div class="glossary-term">Psychology in Marketing</div>
+        <div class="glossary-def">The application of behavioral science principles and cognitive biases to influence consumer decisions and increase campaign effectiveness.</div>
+      </div>
+
+      <div class="glossary-item">
+        <div class="glossary-term">Performance Metrics</div>
+        <div class="glossary-def">Quantifiable measures including CTR, CPC, conversion rate, ROAS, and other KPIs used to evaluate campaign success.</div>
+      </div>
+
+      <div class="glossary-item">
+        <div class="glossary-term">Meta Ads Platform</div>
+        <div class="glossary-def">Facebook and Instagram's integrated advertising network enabling granular targeting, creative testing, and detailed performance analytics.</div>
+      </div>
+
+      <div class="glossary-item">
+        <div class="glossary-term">COE Renewal Loan</div>
+        <div class="glossary-def">A financing product designed to help vehicle owners renew their Certificate of Entitlement (COE) with competitive rates and flexible terms.</div>
+      </div>
+
     </div>
   </section>
 
+  <!-- FOOTER -->
+  <footer class="doc-footer">
+    <p>© 2026 Tembusu Financial Services. All rights reserved. | <a href="https://github.com">View on GitHub</a></p>
+  </footer>
 
-  <!-- ══ SECTION 3: TARGETING ══ -->
-  <section class="section" id="targeting">
-    <div class="section-eyebrow">Section 3</div>
-    <h2 class="section-title">Audience Targeting</h2>
-    <p class="section-intro">Two audience tiers mapped to ad sets: a cold interest-based audience (Set A, primary) running all three creatives, and a warm retargeting/lookalike audience (Set B) running the carousel exclusively. Ensure warm audiences are explicitly excluded from Set A to prevent overlap. All audiences geo-restricted to Singapore.</p>
-    <hr class="section-divider">
-
-    <div class="audience-section">
-      <div class="audience-group-label">Tier 1 — Cold audience (Ad Set A · Static 1 + Static 2 + Carousel)</div>
-      <div class="targeting-grid">
-        <div class="targeting-card">
-          <div class="targeting-label">Demographics</div>
-          <ul class="targeting-list">
-            <li>Location: Singapore</li>
-            <li>Age: 30–65 (peak COE renewal window)</li>
-            <li>Language: English</li>
-            <li>Household income: Top 25–50% (income skew)</li>
-          </ul>
-        </div>
-        <div class="targeting-card">
-          <div class="targeting-label">Interests &amp; behaviours</div>
-          <ul class="targeting-list">
-            <li>Car owners / automotive interest (Toyota, Honda, Hyundai etc.)</li>
-            <li>SGCarMart, Carro, sgCarBay engagers (if available)</li>
-            <li>Personal finance, bank loans, mortgage interest</li>
-            <li>LTA, OneMotoring page followers / engagers</li>
-            <li>Petrol station loyalty programmes (Shell, Esso, Caltex)</li>
-          </ul>
-        </div>
-        <div class="targeting-card">
-          <div class="targeting-label">Exclusions</div>
-          <ul class="targeting-list">
-            <li>Exclude Tier 2 warm audiences (prevent overlap)</li>
-            <li>Exclude existing borrowers (CRM upload)</li>
-            <li>Exclude recent converters (14-day window)</li>
-          </ul>
-        </div>
-        <div class="targeting-card">
-          <div class="targeting-label">Placement</div>
-          <ul class="targeting-list">
-            <li>Facebook Feed (primary — highest intent)</li>
-            <li>Instagram Feed</li>
-            <li>Facebook / Instagram Stories (adapt to 9:16 format)</li>
-            <li>Audience Network: OFF (quality control)</li>
-            <li>Messenger: OFF (reserved for WhatsApp CTA tracking)</li>
-          </ul>
-        </div>
-      </div>
-    </div>
-
-    <div class="audience-section">
-      <div class="audience-group-label">Tier 2 — Warm audience (Ad Set B · Carousel)</div>
-      <div class="targeting-grid">
-        <div class="targeting-card">
-          <div class="targeting-label">Custom audiences</div>
-          <ul class="targeting-list">
-            <li>Website visitors (tembusufs.com) — last 90 days</li>
-            <li>Facebook/Instagram page engagers — last 60 days</li>
-            <li>WhatsApp enquirers (existing contacts, uploaded)</li>
-            <li>Video viewers (50%+ watch time) — last 30 days</li>
-          </ul>
-        </div>
-        <div class="targeting-card">
-          <div class="targeting-label">Lookalike audiences</div>
-          <ul class="targeting-list">
-            <li>1–2% lookalike of past borrowers (CRM upload)</li>
-            <li>1% lookalike of website converters (WhatsApp click event)</li>
-            <li>Exclude: existing active borrowers, recent converters (14-day window)</li>
-          </ul>
-        </div>
-      </div>
-    </div>
-  </section>
-
-
-  <!-- ══ CONCEPT A: CAROUSEL ══ -->
-  <section class="section" id="concept-a">
-    <div class="section-eyebrow">Section 4 · Ad Concept A</div>
-    <h2 class="section-title">Concept A — Carousel: "The Real Cost of Renewal"</h2>
-    <p class="section-intro">An educational 5-card carousel that walks the car owner through the COE renewal decision — addressing cost anxiety, the buy-new comparison, and key product benefits — before closing with a direct CTA. Targets the warm audience and the Uncertain Researcher persona.</p>
-    <hr class="section-divider">
-
-    <!-- Psychology rationale -->
-    <div class="psych-bar">
-      <div class="psych-bar-label">Psychology rationale</div>
-      <div class="psych-bar-text">The carousel format is ideal for the Uncertain Researcher persona who needs to be walked through the decision. Card 1 opens with loss aversion (the hard deadline). Cards 2–3 deploy anchoring and mental accounting to reframe cost. Cards 4–5 apply social proof and authority bias before the CTA. Each card swipe is a micro-commitment (Commitment &amp; Consistency), increasing the probability of enquiry with each slide viewed.</div>
-      <div class="tags" style="margin-top:10px">
-        <span class="tag tag-red">Loss aversion</span>
-        <span class="tag tag-amber">Anchoring</span>
-        <span class="tag tag-green">Mental accounting</span>
-        <span class="tag tag-blue">Social proof</span>
-        <span class="tag tag-blue">Commitment &amp; consistency</span>
-        <span class="tag tag-amber">Authority bias</span>
-      </div>
-    </div>
-
-    <!-- Ad preview -->
-    <div class="ad-panels">
-      <div class="ad-panel">
-        <div class="ad-panel-label">
-          Ad Preview — Facebook &amp; Instagram Feed
-          <div class="platform-badges"><span class="badge-fb">Facebook</span><span class="badge-ig">Instagram</span></div>
-        </div>
-        <div class="carousel-container">
-          <div class="carousel-header">
-            <div class="mock-avatar">
-              <img src="/mnt/project/TembusuLogoIconWhite.png" alt="TBS">
-            </div>
-            <div>
-              <div class="mock-acct-name">Tembusu Financial Services</div>
-              <div class="mock-sponsored">Sponsored · 🌐</div>
-            </div>
-          </div>
-          <div class="primary-text-preview">
-            Your car's COE is expiring. A new car costs $200,000+. There's a smarter way to stay on the road — and it costs less than you think.
-            <span class="truncated"> ...See more</span>
-          </div>
-          <div class="carousel-slides">
-            <!-- Card 1 -->
-            <div class="carousel-card">
-              <div class="carousel-visual cv-1">
-                <div class="static-text-overlay" style="text-align:center;">
-                  <div style="font-size:13px; opacity:0.8; margin-bottom:6px;">⏰ Your COE is expiring.</div>
-                  <div class="cv-text-main">Don't lose the car you've driven for 10 years.</div>
-                </div>
-              </div>
-              <div class="carousel-card-foot">
-                <div class="carousel-card-headline">Act before the deadline</div>
-                <div class="carousel-card-desc">Missing it means forced deregistration</div>
-              </div>
-            </div>
-            <!-- Card 2 -->
-            <div class="carousel-card">
-              <div class="carousel-visual cv-2">
-                <div style="text-align:center; width:100%;">
-                  <div style="font-size:11px; color:var(--muted); margin-bottom:4px;">New car in SG costs</div>
-                  <div style="font-family:'Vollkorn',serif; font-size:26px; font-weight:700; color:#A32D2D;">$200,000+</div>
-                  <div style="font-size:11px; color:var(--muted); margin:8px 0 4px;">COE renewal PQP</div>
-                  <div style="font-family:'Vollkorn',serif; font-size:26px; font-weight:700; color:var(--emerald);">~$57–114k</div>
-                  <div style="font-size:10px; color:var(--muted); margin-top:4px;">Spread over monthly instalments</div>
-                </div>
-              </div>
-              <div class="carousel-card-foot">
-                <div class="carousel-card-headline">Renewal costs a fraction</div>
-                <div class="carousel-card-desc">No bidding. Pay by instalment.</div>
-              </div>
-            </div>
-            <!-- Card 3 -->
-            <div class="carousel-card">
-              <div class="carousel-visual cv-3">
-                <div style="text-align:center;">
-                  <div style="font-size:11px; opacity:0.8; margin-bottom:4px;">Renew from as low as</div>
-                  <div class="cv-big-num">$X/mth</div>
-                  <div class="cv-label">Up to 84 months · No lump sum</div>
-                </div>
-              </div>
-              <div class="carousel-card-foot">
-                <div class="carousel-card-headline">Spread the cost over 7 years</div>
-                <div class="carousel-card-desc">Keep cash flow where it belongs</div>
-              </div>
-            </div>
-            <!-- Card 4 -->
-            <div class="carousel-card">
-              <div class="carousel-visual cv-4">
-                <div style="text-align:center; width:100%;">
-                  <div style="font-size:11px; color:var(--muted); margin-bottom:6px;">Why choose Tembusu?</div>
-                  <div style="font-size:12px; font-weight:600; color:var(--emerald); margin-bottom:3px;">✓ From 2.58% p.a.</div>
-                  <div style="font-size:12px; font-weight:600; color:var(--emerald); margin-bottom:3px;">✓ 0% processing fee</div>
-                  <div style="font-size:12px; font-weight:600; color:var(--emerald); margin-bottom:3px;">✓ Up to 100% financing</div>
-                  <div style="font-size:12px; font-weight:600; color:var(--emerald);">✓ 2,000+ loans funded</div>
-                </div>
-              </div>
-              <div class="carousel-card-foot">
-                <div class="carousel-card-headline">No hidden fees. Direct lender.</div>
-                <div class="carousel-card-desc">From the team behind sgCarMart</div>
-              </div>
-            </div>
-            <!-- Card 5 -->
-            <div class="carousel-card">
-              <div class="carousel-visual cv-5">
-                <div style="text-align:center;">
-                  <div style="font-size:13px; font-weight:600; color:var(--yellow); margin-bottom:8px;">Ready to renew?</div>
-                  <div class="cv-text-main">WhatsApp us your COE expiry date — we handle the rest.</div>
-                </div>
-              </div>
-              <div class="carousel-card-foot">
-                <div class="carousel-card-headline">Same-day assessment</div>
-                <div class="carousel-card-desc">No paperwork needed to start</div>
-              </div>
-            </div>
-          </div>
-          <div class="carousel-cta-row">
-            <button class="mock-cta-btn">💬 WhatsApp Us Now</button>
-          </div>
-          <div class="mock-url">tembusufs.com/coe-renewal-loan</div>
-        </div>
-      </div>
-    </div>
-
-    <!-- Copy spec -->
-    <div class="copy-spec">
-      <div class="copy-spec-title">Full Copy Specification</div>
-
-      <div class="copy-field">
-        <div class="copy-field-label">Primary text <span class="char-count">(125 chars shown · up to 2,200)</span></div>
-        <div class="copy-value">Your car's COE is expiring. A new car costs $200,000+. There's a smarter way to stay on the road — and it costs less than you think.
-
-✓ From 2.58% p.a. — comparable to bank rates
-✓ 0% processing fee — no hidden costs
-✓ Up to 100% PQP financing
-✓ Loan tenure up to 7 years
-✓ 2,000+ loans funded
-
-WhatsApp us your COE expiry date. We assess your case the same day and handle all LTA paperwork.
-
-From the team with roots in sgCarMart — we know Singapore's car market inside out.</div>
-        <div class="copy-note">Front-load the hook ("Your car's COE is expiring") as the first visible line before the "See more" truncation.</div>
-      </div>
-
-      <div class="copy-field">
-        <div class="copy-field-label">Ad headline (below carousel) <span class="char-count">(40 chars max · currently 38)</span></div>
-        <div class="copy-value headline-style">Keep Your Car. Cut the Upfront Cost.</div>
-      </div>
-
-      <div class="copy-field">
-        <div class="copy-field-label">Ad description <span class="char-count">(30 chars max · currently 29)</span></div>
-        <div class="copy-value">From 2.58% p.a. · 0% fees</div>
-      </div>
-
-      <div class="copy-field">
-        <div class="copy-field-label">Call-to-action button</div>
-        <div class="copy-value">Send WhatsApp Message</div>
-      </div>
-
-      <div class="copy-field">
-        <div class="copy-field-label">Carousel slide copy — all 5 cards</div>
-        <div class="slide-spec-grid">
-          <div class="slide-spec-card">
-            <div class="slide-spec-header">Card 1 — The hook (loss framing)</div>
-            <div class="slide-spec-body">
-              <div class="slide-field"><div class="slide-field-label">Headline (40 chars)</div><div class="slide-field-val">"Act Before Your COE Deadline" <em>(30 chars)</em></div></div>
-              <div class="slide-field"><div class="slide-field-label">Description (30 chars)</div><div class="slide-field-val">"Miss it = forced deregistration" <em>(32 chars → trim: "Miss it, lose your car." 23)</em></div></div>
-              <div class="slide-field"><div class="slide-field-label">Visual direction</div><div class="slide-field-val">Dark emerald bg. Clock or calendar icon. Urgent but not alarming tone.</div></div>
-            </div>
-          </div>
-          <div class="slide-spec-card">
-            <div class="slide-spec-header">Card 2 — The anchor (cost comparison)</div>
-            <div class="slide-spec-body">
-              <div class="slide-field"><div class="slide-field-label">Headline (40 chars)</div><div class="slide-field-val">"Renewal Costs a Fraction of New" <em>(32 chars)</em></div></div>
-              <div class="slide-field"><div class="slide-field-label">Description (30 chars)</div><div class="slide-field-val">"No bidding needed. Pay monthly." <em>(32 → trim: "No bidding. Pay monthly." 24)</em></div></div>
-              <div class="slide-field"><div class="slide-field-label">Visual direction</div><div class="slide-field-val">Split comparison: $200k+ in red (new car) vs PQP in green (renewal). Clean white bg.</div></div>
-            </div>
-          </div>
-          <div class="slide-spec-card">
-            <div class="slide-spec-header">Card 3 — Mental accounting (monthly cost)</div>
-            <div class="slide-spec-body">
-              <div class="slide-field"><div class="slide-field-label">Headline (40 chars)</div><div class="slide-field-val">"Spread the Cost Over 7 Years" <em>(30 chars)</em></div></div>
-              <div class="slide-field"><div class="slide-field-label">Description (30 chars)</div><div class="slide-field-val">"Keep your cash flow intact." <em>(28 chars)</em></div></div>
-              <div class="slide-field"><div class="slide-field-label">Visual direction</div><div class="slide-field-val">Emerald bg. Large "from $X/month" in white. Subtext: "Up to 84 months · No lump sum needed".</div></div>
-            </div>
-          </div>
-          <div class="slide-spec-card">
-            <div class="slide-spec-header">Card 4 — Trust/social proof</div>
-            <div class="slide-spec-body">
-              <div class="slide-field"><div class="slide-field-label">Headline (40 chars)</div><div class="slide-field-val">"No Hidden Fees. Direct Lender." <em>(31 chars)</em></div></div>
-              <div class="slide-field"><div class="slide-field-label">Description (30 chars)</div><div class="slide-field-val">"From the team behind sgCarMart." <em>(32 → trim: "sgCarMart's founding team." 26)</em></div></div>
-              <div class="slide-field"><div class="slide-field-label">Visual direction</div><div class="slide-field-val">Light bg. 4 green checkmark trust points. Clean, credible layout.</div></div>
-            </div>
-          </div>
-          <div class="slide-spec-card">
-            <div class="slide-spec-header">Card 5 — CTA card</div>
-            <div class="slide-spec-body">
-              <div class="slide-field"><div class="slide-field-label">Headline (40 chars)</div><div class="slide-field-val">"Same-Day Assessment. No Paperwork." <em>(35 chars)</em></div></div>
-              <div class="slide-field"><div class="slide-field-label">Description (30 chars)</div><div class="slide-field-val">"Just tell us your expiry date." <em>(31 → trim: "Tell us your expiry date." 25)</em></div></div>
-              <div class="slide-field"><div class="slide-field-label">Visual direction</div><div class="slide-field-val">Dark emerald/bottle green. Yellow accent CTA text. WhatsApp icon prominent.</div></div>
-            </div>
-          </div>
-        </div>
-      </div>
-    </div>
-
-    <div class="compliance-box">
-      <div class="compliance-label">⚠ MinLaw compliance check — Concept A</div>
-      <div class="compliance-text">✓ No approval guarantee. ✓ Interest rate stated as "from 2.58% p.a." (not a fixed promise). ✓ No claim of "lowest rate" without qualification. ✓ No unsubstantiated superlatives. ✓ Monthly repayment figure left as "$X/month" — to be filled only once actual rate/tenure is confirmed for a specific borrower. ✓ "2,000+ loans funded" is a factual track record figure, not a marketing claim.</div>
-    </div>
-  </section>
-
-
-  <!-- ══ CONCEPT B: STATIC 1 ══ -->
-  <section class="section" id="concept-b">
-    <div class="section-eyebrow">Section 5 · Ad Concept B</div>
-    <h2 class="section-title">Concept B — Static: "Don't Lose Your Car"</h2>
-    <p class="section-intro">A high-impact single image ad built on pure loss aversion. Designed as a cold-audience pattern interrupt — the visual and headline combination should stop the scroll before the viewer consciously decides to engage. Targets the Loyal Owner and Deadline Rusher personas.</p>
-    <hr class="section-divider">
-
-    <div class="psych-bar">
-      <div class="psych-bar-label">Psychology rationale</div>
-      <div class="psych-bar-text">Loss aversion is the primary lever: the prospect's car — something they already own and are emotionally attached to (endowment effect) — is framed as being at risk. The visual reinforces this by placing the car prominently, then the headline introduces the threat. The CTA offers immediate relief: one WhatsApp message makes the problem disappear. Present bias and low activation energy combine to make the action feel urgent and easy.</div>
-      <div class="tags" style="margin-top:10px">
-        <span class="tag tag-red">Loss aversion</span>
-        <span class="tag tag-amber">Endowment effect</span>
-        <span class="tag tag-blue">Present bias</span>
-        <span class="tag tag-green">Activation energy</span>
-        <span class="tag tag-red">Scarcity / urgency</span>
-      </div>
-    </div>
-
-    <!-- Ad mock preview -->
-    <div class="ad-panels ad-panels-2col">
-      <div class="ad-panel">
-        <div class="ad-panel-label">
-          Feed Preview (1:1 square)
-          <div class="platform-badges"><span class="badge-fb">Facebook</span><span class="badge-ig">Instagram</span></div>
-        </div>
-        <div class="static-ad-container">
-          <div class="carousel-header">
-            <div class="mock-avatar">
-              <img src="/mnt/project/TembusuLogoIconWhite.png" alt="TBS">
-            </div>
-            <div>
-              <div class="mock-acct-name">Tembusu Financial Services</div>
-              <div class="mock-sponsored">Sponsored · 🌐</div>
-            </div>
-          </div>
-          <div class="primary-text-preview">Your COE is expiring. Don't let 10 years of familiarity disappear overnight.</div>
-          <div class="static-visual">
-            <div class="static-img-placeholder bg-emerald-dark" style="min-height:260px;">
-              <div class="static-text-overlay" style="text-align:center; max-width: 280px;">
-                <div style="font-size:28px; margin-bottom:12px;">🚗</div>
-                <div style="font-family:'Vollkorn',serif; font-size:22px; font-weight:700; color:#FFFFFF; line-height:1.2; margin-bottom:10px;">Don't lose the car you've driven for 10 years.</div>
-                <div style="font-size:13px; color:rgba(255,255,255,0.8); margin-bottom:16px; line-height:1.5;">Renew your COE before the deadline — we handle everything.</div>
-                <div style="background:var(--yellow); color:var(--bottle); font-size:12px; font-weight:700; padding:7px 18px; border-radius:20px; display:inline-block;">From 2.58% p.a. · 0% Processing Fee</div>
-              </div>
-            </div>
-          </div>
-          <div class="static-meta-row">
-            <div>
-              <div style="font-size:10px; color:var(--muted); text-transform:uppercase; letter-spacing:0.05em;">TEMBUSUFS.COM</div>
-              <div class="static-headline-text">Renew Your COE — Keep Your Car on the Road</div>
-            </div>
-            <button class="static-cta">Send Message</button>
-          </div>
-        </div>
-      </div>
-
-      <div class="ad-panel">
-        <div class="ad-panel-label">
-          Story Preview (9:16 vertical)
-          <div class="platform-badges"><span class="badge-fb">Stories</span><span class="badge-ig">Stories</span></div>
-        </div>
-        <div class="static-ad-container">
-          <div class="static-visual">
-            <div class="static-img-placeholder bg-emerald-dark" style="min-height:340px; flex-direction:column; justify-content:center;">
-              <div class="static-text-overlay" style="text-align:center; max-width:260px;">
-                <div style="font-size:11px; color:var(--pale); letter-spacing:0.1em; text-transform:uppercase; margin-bottom:14px; font-weight:600;">Tembusu Financial Services</div>
-                <div style="font-family:'Vollkorn',serif; font-size:26px; font-weight:700; color:#FFFFFF; line-height:1.15; margin-bottom:12px;">Your COE expires soon. Don't wait.</div>
-                <div style="font-size:13px; color:rgba(255,255,255,0.75); line-height:1.55; margin-bottom:18px;">Renew from 2.58% p.a. · 0% fee · up to 100% financing · same-day assessment</div>
-                <div style="background:var(--yellow); color:var(--bottle); font-weight:700; font-size:13px; padding:9px 22px; border-radius:24px; display:inline-block;">💬 WhatsApp Us Now</div>
-                <div style="font-size:10.5px; color:rgba(255,255,255,0.5); margin-top:16px;">Swipe up · tembusufs.com/coe-renewal-loan</div>
-              </div>
-            </div>
-          </div>
-        </div>
-      </div>
-    </div>
-
-    <!-- Copy spec -->
-    <div class="copy-spec">
-      <div class="copy-spec-title">Full Copy Specification</div>
-      <div class="copy-field">
-        <div class="copy-field-label">Primary text <span class="char-count">(125 chars shown · up to 2,200)</span></div>
-        <div class="copy-value">Your COE is expiring. Don't let 10 years of familiarity disappear overnight.
-
-Miss the deadline and your car must be deregistered immediately — no exceptions.
-
-Renew your COE with Tembusu:
-✓ From 2.58% p.a. interest (among the lowest)
-✓ No processing fee
-✓ Up to 100% COE financing
-✓ Loan tenure up to 7 years
-✓ Same-day assessment
-✓ We handle all LTA paperwork
-
-Apply at least 4–6 weeks before your expiry. WhatsApp us your plate number and COE expiry date — we'll take it from there.</div>
-        <div class="copy-note">First line must appear before "See more" truncation. "Don't let 10 years of familiarity disappear overnight" activates the endowment effect immediately.</div>
-      </div>
-      <div class="copy-field">
-        <div class="copy-field-label">Ad headline <span class="char-count">(40 chars max · currently 39)</span></div>
-        <div class="copy-value headline-style">Renew Your COE — Keep Your Car on the Road</div>
-      </div>
-      <div class="copy-field">
-        <div class="copy-field-label">Ad description <span class="char-count">(30 chars max · currently 28)</span></div>
-        <div class="copy-value">No processing fee · Direct lender</div>
-      </div>
-      <div class="copy-field">
-        <div class="copy-field-label">CTA button</div>
-        <div class="copy-value">Send WhatsApp Message</div>
-      </div>
-    </div>
-
-    <div class="visual-direction">
-      <div class="visual-direction-title">Visual direction for design team</div>
-      <div class="visual-item"><div class="visual-dot"></div>Background: Emerald-to-Bottle Green gradient (#063222 → #005a3d). Rich, trustworthy, TBS-branded.</div>
-      <div class="visual-item"><div class="visual-dot"></div>Hero element: A Singapore-registered car (sedan — Category A) on a clean road. Warm, aspirational tone. Not distressed or alarming.</div>
-      <div class="visual-item"><div class="visual-dot"></div>Headline text: White Vollkorn serif, large, top-third of image. "Don't lose the car you've driven for 10 years."</div>
-      <div class="visual-item"><div class="visual-dot"></div>Accent bar: Bright Yellow (#E3EF26) pill badge bottom of image — "From 2.58% p.a. · 0% Processing Fee". Yellow on dark green only.</div>
-      <div class="visual-item"><div class="visual-dot"></div>TBS logo: White landscape logo, top-left, with 15px clear space.</div>
-      <div class="visual-item"><div class="visual-dot"></div>Text coverage: Keep text overlay under 20% of image area to comply with Meta's text guidelines.</div>
-      <div class="visual-item"><div class="visual-dot"></div>Formats needed: 1080×1080px (feed), 1080×1920px (stories), 1200×628px (link preview fallback).</div>
-    </div>
-
-    <div class="ab-note">
-      <div class="ab-note-label">A/B Test note</div>
-      <div class="ab-note-text">This static (loss framing) runs simultaneously with Concept C (cost savings framing) against the same cold audience. Monitor cost-per-WhatsApp-click at week 2 and week 4. The winner should absorb the loser's budget from week 5 onwards.</div>
-    </div>
-
-    <div class="compliance-box">
-      <div class="compliance-label">⚠ MinLaw compliance check — Concept B</div>
-      <div class="compliance-text">✓ "Don't lose your car" refers to the natural consequence of not renewing — factually accurate per LTA rules, not a manufactured threat. ✓ "From 2.58% p.a." uses "from" qualifier — not a guaranteed rate. ✓ "Same-day assessment" ≠ same-day approval — no guarantee implied. ✓ No reference to income thresholds, eligibility guarantees, or specific loan amounts. ✓ All product claims (0% processing fee, up to 100% financing) are factual product features, not performance promises.</div>
-    </div>
-  </section>
-
-
-  <!-- ══ CONCEPT C: STATIC 2 ══ -->
-  <section class="section" id="concept-c">
-    <div class="section-eyebrow">Section 6 · Ad Concept C</div>
-    <h2 class="section-title">Concept C — Static: "Keep Driving for Less"</h2>
-    <p class="section-intro">The cost-savings counterpart to Concept B. Where Concept B leads with fear of loss, Concept C leads with financial relief — anchoring the renewal cost against a new car purchase and reframing the PQP as a manageable monthly commitment. Targets the Cash-Flow Constrained persona.</p>
-    <hr class="section-divider">
-
-    <div class="psych-bar">
-      <div class="psych-bar-label">Psychology rationale</div>
-      <div class="psych-bar-text">The anchoring effect and mental accounting do the heavy lifting here. By placing the new car cost ($200k+) prominently before revealing the renewal alternative, the brain recategorises the PQP from "expensive" to "smart saving". The contrast effect (Concept C's visual design deliberately splits the two options side by side) amplifies this. The Door-in-the-Face technique is implicit: after seeing $200k+, the renewal instalment feels like a concession the prospect is giving themselves.</div>
-      <div class="tags" style="margin-top:10px">
-        <span class="tag tag-amber">Anchoring effect</span>
-        <span class="tag tag-green">Mental accounting</span>
-        <span class="tag tag-blue">Contrast effect</span>
-        <span class="tag tag-amber">Door-in-the-face</span>
-        <span class="tag tag-red">Framing effect</span>
-      </div>
-    </div>
-
-    <!-- Ad mock preview -->
-    <div class="ad-panels ad-panels-2col">
-      <div class="ad-panel">
-        <div class="ad-panel-label">
-          Feed Preview (1:1 square)
-          <div class="platform-badges"><span class="badge-fb">Facebook</span><span class="badge-ig">Instagram</span></div>
-        </div>
-        <div class="static-ad-container">
-          <div class="carousel-header">
-            <div class="mock-avatar">
-              <img src="/mnt/project/TembusuLogoIconWhite.png" alt="TBS">
-            </div>
-            <div>
-              <div class="mock-acct-name">Tembusu Financial Services</div>
-              <div class="mock-sponsored">Sponsored · 🌐</div>
-            </div>
-          </div>
-          <div class="primary-text-preview">A new car in Singapore costs $200,000+. Your COE renewal? A fraction of that — spread over monthly instalments.</div>
-          <div class="static-visual">
-            <div class="static-img-placeholder bg-warm" style="min-height:260px; padding:16px;">
-              <div class="static-text-overlay" style="text-align:center; max-width:290px; width:100%;">
-                <div style="font-family:'Vollkorn',serif; font-size:14px; font-weight:600; color:rgba(255,255,255,0.75); margin-bottom:10px;">New car vs COE renewal</div>
-                <div style="display:flex; gap:12px; align-items:center; justify-content:center; margin-bottom:14px;">
-                  <div style="flex:1; text-align:center; background:rgba(255,255,255,0.08); border-radius:8px; padding:10px 8px;">
-                    <div style="font-size:10px; color:rgba(255,255,255,0.6); margin-bottom:4px;">Buy new</div>
-                    <div style="font-family:'Vollkorn',serif; font-size:19px; font-weight:700; color:#ff8080;">$200k+</div>
-                    <div style="font-size:9px; color:rgba(255,255,255,0.5); margin-top:2px;">COE + ARF + taxes</div>
-                  </div>
-                  <div style="color:rgba(255,255,255,0.4); font-size:18px;">vs</div>
-                  <div style="flex:1; text-align:center; background:rgba(185,228,212,0.15); border:1px solid rgba(185,228,212,0.4); border-radius:8px; padding:10px 8px;">
-                    <div style="font-size:10px; color:var(--pale); margin-bottom:4px;">Renew COE</div>
-                    <div style="font-family:'Vollkorn',serif; font-size:19px; font-weight:700; color:#FFFFFF;">$X/mth</div>
-                    <div style="font-size:9px; color:rgba(255,255,255,0.6); margin-top:2px;">Up to 84 months</div>
-                  </div>
-                </div>
-                <div style="background:var(--yellow); color:var(--bottle); font-size:11px; font-weight:700; padding:6px 16px; border-radius:20px; display:inline-block;">2.58% p.a. · 0% Processing Fee</div>
-              </div>
-            </div>
-          </div>
-          <div class="static-meta-row">
-            <div>
-              <div style="font-size:10px; color:var(--muted); text-transform:uppercase; letter-spacing:0.05em;">TEMBUSUFS.COM</div>
-              <div class="static-headline-text">Renew COE from $X/month — No Lump Sum Needed</div>
-            </div>
-            <button class="static-cta">Learn More</button>
-          </div>
-        </div>
-      </div>
-
-      <div class="ad-panel">
-        <div class="ad-panel-label">
-          Story Preview (9:16 vertical)
-          <div class="platform-badges"><span class="badge-fb">Stories</span><span class="badge-ig">Stories</span></div>
-        </div>
-        <div class="static-ad-container">
-          <div class="static-visual">
-            <div class="static-img-placeholder bg-warm" style="min-height:340px;">
-              <div class="static-text-overlay" style="text-align:center; max-width:260px;">
-                <div style="font-size:11px; color:var(--pale); letter-spacing:0.1em; text-transform:uppercase; margin-bottom:16px; font-weight:600;">Smart move for Singapore car owners</div>
-                <div style="font-family:'Vollkorn',serif; font-size:23px; font-weight:700; color:#FFFFFF; line-height:1.2; margin-bottom:8px;">A new car costs $200,000+.</div>
-                <div style="font-family:'Vollkorn',serif; font-size:23px; font-weight:700; color:var(--yellow); line-height:1.2; margin-bottom:16px;">COE renewal? A fraction of that.</div>
-                <div style="font-size:13px; color:rgba(255,255,255,0.75); line-height:1.5; margin-bottom:18px;">From 2.58% p.a. · No processing fee · Up to 100% financing · Up to 7 years tenure</div>
-                <div style="background:var(--yellow); color:var(--bottle); font-weight:700; font-size:13px; padding:9px 22px; border-radius:24px; display:inline-block;">💬 Get a Free Assessment</div>
-              </div>
-            </div>
-          </div>
-        </div>
-      </div>
-    </div>
-
-    <!-- Copy spec -->
-    <div class="copy-spec">
-      <div class="copy-spec-title">Full Copy Specification</div>
-      <div class="copy-field">
-        <div class="copy-field-label">Primary text <span class="char-count">(125 chars shown · up to 2,200)</span></div>
-        <div class="copy-value">A new car in Singapore costs $200,000+. Your COE renewal? A fraction of that — spread over monthly instalments.
-
-Most car owners don't realise how affordable COE renewal can be when financed correctly.
-
-Tembusu COE Renewal Loan:
-✓ From 2.58% p.a. — comparable to bank rates
-✓ 0% processing fee — no hidden costs
-✓ Finance up to 100% of your PQP
-✓ Tenure: up to 7 years (10-yr renewal) or 4.5 years (5-yr renewal)
-✓ 2,000+ loans funded
-✓ Direct lender — no broker, no extra fees
-
-WhatsApp us today. We'll calculate your monthly repayment and check your eligibility — no obligation.</div>
-        <div class="copy-note">Lead with the $200k anchor as the very first line. This is the most critical copy element — it sets the entire psychological frame before "See more" truncation.</div>
-      </div>
-      <div class="copy-field">
-        <div class="copy-field-label">Ad headline <span class="char-count">(40 chars max · currently 40)</span></div>
-        <div class="copy-value headline-style">Renew COE from $X/month. No Lump Sum.</div>
-        <div class="copy-note">Fill "$X" with a realistic indicative figure once rate/tenure is confirmed. E.g. "from ~$1,000/month" for a Cat A 10-yr renewal at mid-range PQP.</div>
-      </div>
-      <div class="copy-field">
-        <div class="copy-field-label">Ad description <span class="char-count">(30 chars max · currently 29)</span></div>
-        <div class="copy-value">2.58% p.a. · 0% fee · 7yr tenure</div>
-      </div>
-      <div class="copy-field">
-        <div class="copy-field-label">CTA button</div>
-        <div class="copy-value">Learn More → (routes to landing page) or "Send WhatsApp Message" for direct lead capture</div>
-        <div class="copy-note">Concept C is slightly softer in tone ("A fraction of that" vs "Don't lose your car") — "Learn More" as CTA may attract higher-funnel clicks. Test both CTAs as separate ad variants within this ad set.</div>
-      </div>
-    </div>
-
-    <div class="visual-direction">
-      <div class="visual-direction-title">Visual direction for design team</div>
-      <div class="visual-item"><div class="visual-dot"></div>Background: Deep green (#1a3a2a → #005a3d) with a subtle split-screen composition — left panel darker, right panel slightly lighter, implying a "before/after" or "old vs new" comparison.</div>
-      <div class="visual-item"><div class="visual-dot"></div>Key visual element: Side-by-side comparison panel (as shown in mock). "$200,000+" in a muted red/warning tone on the left. Monthly instalment figure in white/pale green on the right, highlighted with an accent border.</div>
-      <div class="visual-item"><div class="visual-dot"></div>Typography: Vollkorn for all numbers and main headline. Inter for supporting copy. White primary, Pale Green (#b9e4d4) for supporting text.</div>
-      <div class="visual-item"><div class="visual-dot"></div>Yellow accent badge: "2.58% p.a. · 0% Processing Fee" — bottom of image, Yellow (#E3EF26) pill on dark background only.</div>
-      <div class="visual-item"><div class="visual-dot"></div>Tone: Rational, confident, analytical. Not urgent or alarming. This ad speaks to the financially-minded persona who wants to make the smart decision.</div>
-      <div class="visual-item"><div class="visual-dot"></div>Formats needed: 1080×1080px (feed), 1080×1920px (stories), 1200×628px (link preview fallback).</div>
-    </div>
-
-    <div class="ab-note">
-      <div class="ab-note-label">A/B test note</div>
-      <div class="ab-note-text">Concept C (cost-reframe) vs Concept B (loss-framing) is the primary A/B test for Month 1. Both run on identical cold audiences with identical budgets. The hypothesis: loss-framing (B) will win on CTR; cost-reframe (C) may win on lead quality (higher intent, less reactive). Track both CTR and WhatsApp conversation quality.</div>
-    </div>
-
-    <div class="compliance-box">
-      <div class="compliance-label">⚠ MinLaw compliance check — Concept C</div>
-      <div class="compliance-text">✓ "$200,000+" is an accurate market reference, not a promise about TBS products. ✓ "From 2.58% p.a." uses "from" qualifier. ✓ Monthly repayment displayed as "$X/month" — to be filled with a representative illustrative figure, not a guaranteed quote. ✓ "Among the lowest available" qualifies the rate comparison — avoid "lowest in market" without independent verification. ✓ "No obligation" assessment is accurate — enquiry does not bind the borrower.</div>
-    </div>
-  </section>
-
-
-  <!-- ══ SECTION 7: COMPLIANCE ══ -->
-  <section class="section" id="compliance">
-    <div class="section-eyebrow">Section 7</div>
-    <h2 class="section-title">MinLaw Compliance Summary</h2>
-    <p class="section-intro">All three ad concepts are designed to comply with MinLaw Advertising Directions for licensed moneylenders. The following principles govern every piece of copy in this campaign.</p>
-    <hr class="section-divider">
-
-    <table class="strat-table">
-      <thead>
-        <tr>
-          <th>Rule</th>
-          <th>What it means in practice</th>
-          <th>How it is applied in these ads</th>
-        </tr>
-      </thead>
-      <tbody>
-        <tr>
-          <td>No rate promises</td>
-          <td>Interest rates cannot be stated as guaranteed or fixed for all borrowers</td>
-          <td>All rate mentions use "from 2.58% p.a." — the "from" qualifier is mandatory and must not be removed.</td>
-        </tr>
-        <tr>
-          <td>No approval guarantees</td>
-          <td>Cannot state or imply that all applicants will be approved</td>
-          <td>"Same-day assessment" is used, not "same-day approval". "Check eligibility" language used, not "get approved instantly".</td>
-        </tr>
-        <tr>
-          <td>No unsubstantiated superlatives</td>
-          <td>Claims like "best", "cheapest", "lowest" require evidence</td>
-          <td>"Among the lowest available" used for rate claim. "2,000+ loans funded" is a factual figure, not a superlative.</td>
-        </tr>
-        <tr>
-          <td>No targeting of vulnerable borrowers</td>
-          <td>Ads should not target people in financial distress</td>
-          <td>All copy frames renewal as a financially rational choice, not a last resort. Tone is empowering, not exploitative.</td>
-        </tr>
-        <tr>
-          <td>Indicative repayment figures</td>
-          <td>If monthly repayments are shown, they must be clearly labelled as indicative</td>
-          <td>"$X/month" placeholder used — to be replaced with a representative figure labelled "indicative repayment" with standard disclaimer.</td>
-        </tr>
-        <tr>
-          <td>Lender identity</td>
-          <td>Ads must clearly identify the licensed lender</td>
-          <td>All ads carry "Tembusu Financial Services" as the advertiser. Landing page must display licence number and MinLaw registry link.</td>
-        </tr>
-      </tbody>
-    </table>
-
-    <div class="callout">
-      <div class="callout-label">Recommended landing page disclaimer (below the fold)</div>
-      <div class="callout-text" style="font-style:italic; font-size:12.5px; color: var(--muted);">
-        "Interest rate quoted is indicative and subject to individual credit assessment. Actual rate may vary. Tembusu Financial Services is a licensed moneylender under the Ministry of Law, Singapore. Licence No. [XXX]. This advertisement has not been reviewed by the Ministry of Law."
-      </div>
-    </div>
-  </section>
-
-</div><!-- /doc-body -->
-
-<!-- FOOTER -->
-<footer class="doc-footer">
-  <img src="/mnt/project/TembusuLogoLandscapeWhite.png" alt="Tembusu Financial Services" class="footer-logo">
-  <div style="text-align:right; line-height:1.6; font-size:11.5px; color:rgba(255,255,255,0.6);">
-    COE Renewal Loan — Meta Ads Campaign Brief · April 2026<br>
-    Internal use only · Tembusu Financial Services · tembusufs.com
-  </div>
-</footer>
+</main>
 
 </body>
 </html>
