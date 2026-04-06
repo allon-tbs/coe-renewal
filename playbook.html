@@ -1,0 +1,1104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>COE Renewal Loan — Marketing Psychology Playbook | Tembusu Financial Services</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Vollkorn:wght@400;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --emerald: #005a3d;
+    --bottle: #063222;
+    --pale: #b9e4d4;
+    --yellow: #E3EF26;
+    --charcoal: #2E2E2E;
+    --beige: #F5F0E8;
+    --white: #ffffff;
+    --grad-1: linear-gradient(135deg, #063222, #005a3d);
+    --border: #d6ece3;
+    --muted: #6b7c74;
+    --light-bg: #f4faf7;
+  }
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+  body {
+    font-family: 'Inter', Arial, sans-serif;
+    font-size: 13px;
+    color: var(--charcoal);
+    background: var(--white);
+    line-height: 1.6;
+  }
+
+  /* ── HEADER ── */
+  .doc-header {
+    background: var(--grad-1);
+    color: var(--white);
+    padding: 48px 56px 44px;
+    position: relative;
+    overflow: hidden;
+  }
+  .doc-header::after {
+    content: '';
+    position: absolute;
+    bottom: -1px; left: 0; right: 0;
+    height: 4px;
+    background: var(--yellow);
+  }
+  .header-logo {
+    height: 36px;
+    margin-bottom: 32px;
+    display: block;
+  }
+  .header-tag {
+    font-family: 'Inter', sans-serif;
+    font-size: 11px;
+    font-weight: 600;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    color: var(--pale);
+    margin-bottom: 10px;
+  }
+  .header-title {
+    font-family: 'Vollkorn', Georgia, serif;
+    font-size: 32px;
+    font-weight: 700;
+    color: var(--white);
+    line-height: 1.2;
+    margin-bottom: 12px;
+    max-width: 640px;
+  }
+  .header-sub {
+    font-size: 14px;
+    color: rgba(255,255,255,0.75);
+    max-width: 580px;
+    line-height: 1.6;
+    margin-bottom: 28px;
+  }
+  .header-meta {
+    display: flex;
+    gap: 24px;
+    flex-wrap: wrap;
+  }
+  .meta-pill {
+    background: rgba(255,255,255,0.12);
+    border: 1px solid rgba(255,255,255,0.2);
+    border-radius: 20px;
+    padding: 5px 14px;
+    font-size: 12px;
+    color: rgba(255,255,255,0.85);
+  }
+
+  /* ── LAYOUT ── */
+  .doc-body {
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 0 40px 80px;
+  }
+
+  /* ── NAV ── */
+  .toc {
+    background: var(--beige);
+    border-left: 4px solid var(--emerald);
+    padding: 28px 32px;
+    margin: 40px 0 48px;
+    border-radius: 0 8px 8px 0;
+  }
+  .toc-title {
+    font-family: 'Vollkorn', serif;
+    font-size: 15px;
+    font-weight: 600;
+    color: var(--emerald);
+    margin-bottom: 14px;
+  }
+  .toc-list {
+    list-style: none;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 6px 32px;
+  }
+  .toc-list li a {
+    color: var(--charcoal);
+    text-decoration: none;
+    font-size: 13px;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+  }
+  .toc-list li a:hover { color: var(--emerald); }
+  .toc-num {
+    font-size: 11px;
+    font-weight: 600;
+    color: var(--emerald);
+    background: rgba(0,90,61,0.1);
+    border-radius: 50%;
+    width: 20px; height: 20px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+  }
+
+  /* ── SECTION HEADERS ── */
+  .section {
+    margin-bottom: 60px;
+    scroll-margin-top: 24px;
+  }
+  .section-eyebrow {
+    font-size: 11px;
+    font-weight: 600;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    color: var(--emerald);
+    margin-bottom: 8px;
+  }
+  .section-title {
+    font-family: 'Vollkorn', Georgia, serif;
+    font-size: 24px;
+    font-weight: 700;
+    color: var(--charcoal);
+    margin-bottom: 8px;
+    line-height: 1.25;
+  }
+  .section-intro {
+    font-size: 13.5px;
+    color: var(--muted);
+    max-width: 680px;
+    line-height: 1.65;
+    margin-bottom: 28px;
+  }
+  .section-divider {
+    border: none;
+    border-top: 1px solid var(--border);
+    margin-bottom: 36px;
+  }
+
+  /* ── METRIC CARDS ── */
+  .metrics-row {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 16px;
+    margin-bottom: 32px;
+  }
+  .metric-card {
+    background: var(--light-bg);
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    padding: 18px 20px;
+    border-top: 3px solid var(--emerald);
+  }
+  .metric-label {
+    font-size: 11px;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.07em;
+    color: var(--muted);
+    margin-bottom: 6px;
+  }
+  .metric-value {
+    font-family: 'Vollkorn', serif;
+    font-size: 26px;
+    font-weight: 700;
+    color: var(--emerald);
+    margin-bottom: 4px;
+    line-height: 1;
+  }
+  .metric-note {
+    font-size: 11.5px;
+    color: var(--muted);
+    line-height: 1.5;
+  }
+
+  /* ── TRIGGER CARDS ── */
+  .trigger-list { display: flex; flex-direction: column; gap: 16px; }
+  .trigger-card {
+    background: var(--white);
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    padding: 20px 24px;
+    display: flex;
+    gap: 18px;
+    align-items: flex-start;
+    page-break-inside: avoid;
+  }
+  .trigger-icon {
+    font-size: 22px;
+    width: 44px; height: 44px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+  }
+  .icon-red    { background: #fde8e8; }
+  .icon-amber  { background: #fef3dc; }
+  .icon-blue   { background: #e3f0fd; }
+  .icon-green  { background: #e3f4ec; }
+  .icon-purple { background: #ede8fd; }
+  .trigger-body { flex: 1; }
+  .trigger-title {
+    font-weight: 600;
+    font-size: 14px;
+    color: var(--charcoal);
+    margin-bottom: 5px;
+  }
+  .trigger-desc {
+    font-size: 13px;
+    color: #4a5a53;
+    line-height: 1.6;
+    margin-bottom: 8px;
+  }
+  .trigger-insight {
+    font-size: 12px;
+    color: var(--muted);
+    font-style: italic;
+    border-left: 2px solid var(--pale);
+    padding-left: 10px;
+    margin-bottom: 10px;
+    line-height: 1.5;
+  }
+
+  /* ── TAGS ── */
+  .tags { display: flex; flex-wrap: wrap; gap: 6px; }
+  .tag {
+    font-size: 11px;
+    font-weight: 500;
+    padding: 3px 9px;
+    border-radius: 20px;
+  }
+  .tag-green  { background: #d6f0e4; color: #0a5c30; }
+  .tag-amber  { background: #fdefd4; color: #7a4a00; }
+  .tag-red    { background: #fde0e0; color: #7a1515; }
+  .tag-blue   { background: #dceffe; color: #0a3e74; }
+  .tag-purple { background: #e8e2fd; color: #3a2080; }
+
+  /* ── PERSONA CARDS ── */
+  .persona-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 18px;
+  }
+  .persona-card {
+    background: var(--white);
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    padding: 22px 24px;
+    page-break-inside: avoid;
+  }
+  .persona-header {
+    display: flex;
+    gap: 14px;
+    align-items: center;
+    margin-bottom: 14px;
+    padding-bottom: 14px;
+    border-bottom: 1px solid var(--border);
+  }
+  .persona-avatar {
+    width: 42px; height: 42px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: 600;
+    font-size: 13px;
+    flex-shrink: 0;
+    color: var(--white);
+  }
+  .av-blue   { background: #185FA5; }
+  .av-amber  { background: #BA7517; }
+  .av-red    { background: #A32D2D; }
+  .av-green  { background: var(--emerald); }
+  .persona-name {
+    font-family: 'Vollkorn', serif;
+    font-size: 15px;
+    font-weight: 600;
+    color: var(--charcoal);
+    line-height: 1.2;
+  }
+  .persona-role { font-size: 12px; color: var(--muted); margin-top: 2px; }
+  .persona-row { margin-bottom: 10px; }
+  .persona-label {
+    font-size: 11px;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.07em;
+    color: var(--emerald);
+    margin-bottom: 3px;
+  }
+  .persona-text { font-size: 13px; color: #4a5a53; line-height: 1.55; }
+  .persona-quote {
+    background: var(--beige);
+    border-left: 3px solid var(--emerald);
+    border-radius: 0 6px 6px 0;
+    padding: 9px 12px;
+    font-size: 12.5px;
+    font-style: italic;
+    color: var(--charcoal);
+    margin: 12px 0 12px;
+    line-height: 1.5;
+  }
+
+  /* ── PSYCHOLOGY LEVERS ── */
+  .lever-section {
+    margin-bottom: 28px;
+  }
+  .lever-section-label {
+    font-size: 11px;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+    color: var(--muted);
+    padding: 6px 0;
+    border-bottom: 1px solid var(--border);
+    margin-bottom: 14px;
+  }
+  .lever-card {
+    background: var(--white);
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    padding: 18px 22px;
+    margin-bottom: 12px;
+    page-break-inside: avoid;
+  }
+  .lever-title {
+    font-weight: 600;
+    font-size: 14px;
+    color: var(--charcoal);
+    margin-bottom: 5px;
+  }
+  .lever-desc {
+    font-size: 13px;
+    color: #4a5a53;
+    line-height: 1.6;
+    margin-bottom: 10px;
+  }
+  .copy-example {
+    background: var(--beige);
+    border-left: 3px solid var(--emerald);
+    border-radius: 0 6px 6px 0;
+    padding: 9px 14px;
+    font-size: 12.5px;
+    font-style: italic;
+    color: var(--charcoal);
+    line-height: 1.5;
+    margin: 10px 0;
+  }
+  .copy-example-label {
+    font-size: 10px;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+    color: var(--muted);
+    margin-bottom: 4px;
+  }
+
+  /* ── COPY FRAMEWORKS ── */
+  .copy-block-group {
+    background: var(--white);
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    overflow: hidden;
+    margin-bottom: 20px;
+    page-break-inside: avoid;
+  }
+  .copy-block-header {
+    background: var(--emerald);
+    color: var(--white);
+    font-size: 12px;
+    font-weight: 600;
+    padding: 10px 18px;
+    text-transform: uppercase;
+    letter-spacing: 0.07em;
+  }
+  .copy-item {
+    padding: 13px 18px;
+    border-bottom: 1px solid var(--border);
+    font-size: 13px;
+    color: var(--charcoal);
+    line-height: 1.55;
+    display: flex;
+    gap: 10px;
+    align-items: flex-start;
+  }
+  .copy-item:last-child { border-bottom: none; }
+  .copy-bullet {
+    width: 6px; height: 6px;
+    border-radius: 50%;
+    background: var(--emerald);
+    flex-shrink: 0;
+    margin-top: 5px;
+  }
+
+  /* Objections table */
+  .obj-table { width: 100%; border-collapse: collapse; margin-bottom: 20px; }
+  .obj-table th {
+    background: var(--emerald);
+    color: var(--white);
+    font-size: 12px;
+    font-weight: 600;
+    text-align: left;
+    padding: 10px 16px;
+    letter-spacing: 0.04em;
+  }
+  .obj-table td {
+    padding: 12px 16px;
+    font-size: 13px;
+    vertical-align: top;
+    border-bottom: 1px solid var(--border);
+    line-height: 1.55;
+  }
+  .obj-table tr:last-child td { border-bottom: none; }
+  .obj-table tr:nth-child(even) td { background: var(--light-bg); }
+  .obj-q-cell { font-weight: 500; color: var(--charcoal); width: 38%; }
+  .obj-a-cell { color: #4a5a53; }
+
+  /* ── FUNNEL ── */
+  .funnel-stage {
+    display: flex;
+    gap: 20px;
+    padding: 22px 24px;
+    background: var(--white);
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    margin-bottom: 12px;
+    align-items: flex-start;
+    page-break-inside: avoid;
+    position: relative;
+  }
+  .stage-badge {
+    width: 36px; height: 36px;
+    border-radius: 50%;
+    background: var(--emerald);
+    color: var(--white);
+    font-weight: 700;
+    font-size: 14px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+    margin-top: 2px;
+  }
+  .stage-body { flex: 1; }
+  .stage-title {
+    font-family: 'Vollkorn', serif;
+    font-size: 15px;
+    font-weight: 600;
+    color: var(--charcoal);
+    margin-bottom: 8px;
+  }
+  .stage-row {
+    margin-bottom: 6px;
+    font-size: 13px;
+    color: #4a5a53;
+    line-height: 1.55;
+  }
+  .stage-row strong { color: var(--charcoal); font-weight: 600; }
+  .stage-hook {
+    margin-top: 10px;
+  }
+
+  /* Urgency bars */
+  .urgency-section { margin-bottom: 28px; }
+  .urgency-row {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 10px;
+  }
+  .urgency-label {
+    font-size: 12px;
+    color: var(--muted);
+    width: 130px;
+    flex-shrink: 0;
+  }
+  .urgency-track {
+    flex: 1;
+    height: 8px;
+    background: var(--beige);
+    border-radius: 4px;
+    overflow: hidden;
+  }
+  .urgency-fill { height: 100%; border-radius: 4px; }
+  .u-low    { width: 15%; background: #0F6E56; }
+  .u-med    { width: 38%; background: #BA7517; }
+  .u-high   { width: 65%; background: #D85A30; }
+  .u-peak   { width: 96%; background: #A32D2D; }
+  .urgency-level {
+    font-size: 11px;
+    font-weight: 600;
+    width: 36px;
+    text-align: right;
+    flex-shrink: 0;
+  }
+  .lv-low    { color: #0F6E56; }
+  .lv-med    { color: #BA7517; }
+  .lv-high   { color: #D85A30; }
+  .lv-peak   { color: #A32D2D; }
+
+  /* ── CALLOUT BOX ── */
+  .callout {
+    background: var(--light-bg);
+    border: 1px solid var(--border);
+    border-left: 4px solid var(--emerald);
+    border-radius: 0 10px 10px 0;
+    padding: 18px 22px;
+    margin-top: 24px;
+    page-break-inside: avoid;
+  }
+  .callout-label {
+    font-size: 11px;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+    color: var(--emerald);
+    margin-bottom: 8px;
+  }
+  .callout-text {
+    font-size: 13.5px;
+    color: var(--charcoal);
+    line-height: 1.65;
+  }
+
+  /* ── FOOTER ── */
+  .doc-footer {
+    background: var(--bottle);
+    color: rgba(255,255,255,0.6);
+    padding: 28px 56px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-size: 11.5px;
+    margin-top: 60px;
+    flex-wrap: wrap;
+    gap: 12px;
+  }
+  .footer-logo { height: 22px; opacity: 0.7; }
+  .footer-text { text-align: right; line-height: 1.6; }
+
+  /* ── PRINT ── */
+  @media print {
+    .doc-header { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+    .section { page-break-inside: avoid; }
+    body { font-size: 11px; }
+  }
+</style>
+</head>
+<body>
+
+<!-- ══ HEADER ══ -->
+<header class="doc-header">
+  <img src="/mnt/project/TembusuLogoLandscapeWhite.png" alt="Tembusu Financial Services" class="header-logo">
+  <div class="header-tag">Marketing Psychology Playbook</div>
+  <h1 class="header-title">COE Renewal Loan — Buyer Psychology &amp; Conversion Guide</h1>
+  <p class="header-sub">A framework for understanding why car owners seek COE renewal financing, what emotional forces drive their decision, and how Tembusu Financial Services can influence conversion at every stage of the buyer journey.</p>
+  <div class="header-meta">
+    <span class="meta-pill">April 2026</span>
+    <span class="meta-pill">Marketing — Internal Use</span>
+    <span class="meta-pill">MinLaw Compliant Guidance</span>
+    <span class="meta-pill">5 Sections</span>
+  </div>
+</header>
+
+<!-- ══ BODY ══ -->
+<div class="doc-body">
+
+  <!-- Table of Contents -->
+  <nav class="toc">
+    <div class="toc-title">Contents</div>
+    <ul class="toc-list">
+      <li><a href="#triggers"><span class="toc-num">1</span>Emotional triggers &amp; fears</a></li>
+      <li><a href="#personas"><span class="toc-num">2</span>Buyer personas</a></li>
+      <li><a href="#psychology"><span class="toc-num">3</span>Psychology levers to deploy</a></li>
+      <li><a href="#copy"><span class="toc-num">4</span>Copy frameworks &amp; messaging</a></li>
+      <li><a href="#funnel"><span class="toc-num">5</span>Conversion funnel architecture</a></li>
+    </ul>
+  </nav>
+
+
+  <!-- ══ SECTION 1: TRIGGERS ══ -->
+  <section class="section" id="triggers">
+    <div class="section-eyebrow">Section 1</div>
+    <h2 class="section-title">Emotional Triggers &amp; Core Fears</h2>
+    <p class="section-intro">COE renewal is never just a financial transaction. Understanding the emotional state of someone approaching this decision unlocks more persuasive, empathetic marketing — and reveals where the real conversion barriers lie.</p>
+    <hr class="section-divider">
+
+    <!-- Market context metrics -->
+    <div class="metrics-row">
+      <div class="metric-card">
+        <div class="metric-label">Cat A PQP (Apr 2026)</div>
+        <div class="metric-value">~$114k</div>
+        <div class="metric-note">vs $200k+ for a new car — renewal becomes the rational choice</div>
+      </div>
+      <div class="metric-card">
+        <div class="metric-label">Recommended lead time</div>
+        <div class="metric-value">4–6 wks</div>
+        <div class="metric-note">Before COE expiry — after which urgency and anxiety spike sharply</div>
+      </div>
+      <div class="metric-card">
+        <div class="metric-label">Late renewal penalty</div>
+        <div class="metric-value">$50/day</div>
+        <div class="metric-note">Plus forced deregistration if not renewed within 1 month of expiry</div>
+      </div>
+    </div>
+
+    <!-- Trigger cards -->
+    <div class="trigger-list">
+
+      <div class="trigger-card">
+        <div class="trigger-icon icon-red">⚡</div>
+        <div class="trigger-body">
+          <div class="trigger-title">Fear of losing the car — loss aversion at its peak</div>
+          <div class="trigger-desc">After 10 years, a car owner has deep familiarity, comfort, and emotional attachment to their vehicle. The prospect of losing it is not merely an inconvenience — it is a psychological loss of an object tied to identity, daily routine, and status. The car is already "theirs" in every meaningful sense.</div>
+          <div class="trigger-insight">"Losses feel roughly twice as painful as equivalent gains feel good." — Prospect Theory (Kahneman &amp; Tversky)</div>
+          <div class="tags">
+            <span class="tag tag-red">Loss aversion</span>
+            <span class="tag tag-amber">Endowment effect</span>
+            <span class="tag tag-blue">Status quo bias</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="trigger-card">
+        <div class="trigger-icon icon-amber">⏰</div>
+        <div class="trigger-body">
+          <div class="trigger-title">Time pressure — a real, government-enforced deadline</div>
+          <div class="trigger-desc">Unlike most financial products where urgency must be manufactured, COE renewal has a hard LTA deadline. Missing it means losing the car immediately, plus $50/day in grace-period penalties. This creates genuine urgency — the marketer's job is to make sure it is felt at the right time, not manufactured artificially.</div>
+          <div class="trigger-insight">Zeigarnik effect: the unfinished task (renewing the COE) occupies the mind constantly as the deadline approaches, creating cognitive discomfort that only resolution can relieve.</div>
+          <div class="tags">
+            <span class="tag tag-red">Scarcity / urgency</span>
+            <span class="tag tag-amber">Present bias</span>
+            <span class="tag tag-blue">Zeigarnik effect</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="trigger-card">
+        <div class="trigger-icon icon-blue">💰</div>
+        <div class="trigger-body">
+          <div class="trigger-title">Sticker shock — the PQP feels overwhelming as a lump sum</div>
+          <div class="trigger-desc">Even though renewal is objectively cheaper than buying new, the raw PQP figure — $80,000 to $130,000 depending on category — triggers an instinctive avoidance response. The financing message must reframe this sum into monthly instalments before the brain categorises it as "too expensive".</div>
+          <div class="trigger-insight">Mental accounting: "$1,200/month" and "$86,000 PQP" represent the same financial commitment but are processed in completely different psychological "accounts".</div>
+          <div class="tags">
+            <span class="tag tag-green">Mental accounting</span>
+            <span class="tag tag-amber">Framing effect</span>
+            <span class="tag tag-blue">Anchoring</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="trigger-card">
+        <div class="trigger-icon icon-green">🤔</div>
+        <div class="trigger-body">
+          <div class="trigger-title">Decision paralysis — renew vs buy new vs scrap</div>
+          <div class="trigger-desc">Car owners weigh COE renewal against buying a new car, purchasing a used vehicle, or scrapping for PARF/COE rebates. This is a high-stakes, multi-variable decision with long-term financial and lifestyle consequences. The paradox of choice frequently causes procrastination — which, for COE renewal, has a hard financial penalty attached to it.</div>
+          <div class="trigger-insight">Hick's Law: decision time increases with the number of choices. Helping the prospect simplify to a clear "best path" converts faster than giving them more to think about.</div>
+          <div class="tags">
+            <span class="tag tag-amber">Paradox of choice</span>
+            <span class="tag tag-red">Regret aversion</span>
+            <span class="tag tag-green">Jobs to be done</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="trigger-card">
+        <div class="trigger-icon icon-purple">📋</div>
+        <div class="trigger-body">
+          <div class="trigger-title">Process anxiety — "Is this complicated to arrange?"</div>
+          <div class="trigger-desc">LTA paperwork, loan applications, vehicle inspections, and correctly timing the PQP all feel daunting to the uninitiated. Competitors win business by handling all of this for the borrower. Reducing perceived process complexity — both in messaging and in the actual experience — is a major conversion lever.</div>
+          <div class="trigger-insight">Activation energy: the initial effort required to start a process is the biggest barrier, not the process itself. Make enquiring feel trivially easy.</div>
+          <div class="tags">
+            <span class="tag tag-green">Activation energy</span>
+            <span class="tag tag-blue">BJ Fogg model</span>
+            <span class="tag tag-amber">Status quo bias</span>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+
+  <!-- ══ SECTION 2: PERSONAS ══ -->
+  <section class="section" id="personas">
+    <div class="section-eyebrow">Section 2</div>
+    <h2 class="section-title">Buyer Personas</h2>
+    <p class="section-intro">Each persona has a distinct emotional state, primary fear, and key job-to-be-done. Tailoring messaging to the persona — rather than broadcasting the same message to all — dramatically improves relevance and conversion rate.</p>
+    <hr class="section-divider">
+
+    <div class="persona-grid">
+
+      <div class="persona-card">
+        <div class="persona-header">
+          <div class="persona-avatar av-blue">LO</div>
+          <div>
+            <div class="persona-name">The Loyal Owner</div>
+            <div class="persona-role">Attachment-driven · Car in good condition · 50s–60s</div>
+          </div>
+        </div>
+        <div class="persona-row">
+          <div class="persona-label">Primary fear</div>
+          <div class="persona-text">Losing a car they know and trust. Buying new feels overwhelming, unfamiliar, and unjustifiably expensive.</div>
+        </div>
+        <div class="persona-row">
+          <div class="persona-label">Psychological insight</div>
+          <div class="persona-text">The endowment effect is strongest here. They have "owned" this car for 10 years. The decision is already made emotionally — they just need financing reassurance to proceed.</div>
+        </div>
+        <div class="persona-quote">"Keep the car you already know and love — without paying it all upfront."</div>
+        <div class="tags">
+          <span class="tag tag-amber">Endowment effect</span>
+          <span class="tag tag-red">Loss aversion</span>
+          <span class="tag tag-green">Reciprocity</span>
+        </div>
+      </div>
+
+      <div class="persona-card">
+        <div class="persona-header">
+          <div class="persona-avatar av-amber">CF</div>
+          <div>
+            <div class="persona-name">The Cash-Flow Constrained</div>
+            <div class="persona-role">Wants to renew · Worried about affordability · 35–55</div>
+          </div>
+        </div>
+        <div class="persona-row">
+          <div class="persona-label">Primary fear</div>
+          <div class="persona-text">The PQP lump sum feels out of reach. They want to renew but are unsure they can absorb such a large outlay without financial strain.</div>
+        </div>
+        <div class="persona-row">
+          <div class="persona-label">Psychological insight</div>
+          <div class="persona-text">Present bias is active — they want the solution now, not in 5 years of saving. Reframing the PQP as a manageable monthly payment removes the perceived barrier entirely.</div>
+        </div>
+        <div class="persona-quote">"Renew your COE from around $X/month. No large lump sum needed."</div>
+        <div class="tags">
+          <span class="tag tag-green">Mental accounting</span>
+          <span class="tag tag-blue">Present bias</span>
+          <span class="tag tag-amber">Framing effect</span>
+        </div>
+      </div>
+
+      <div class="persona-card">
+        <div class="persona-header">
+          <div class="persona-avatar av-red">UR</div>
+          <div>
+            <div class="persona-name">The Uncertain Researcher</div>
+            <div class="persona-role">First renewal · Overwhelmed by process · 40s</div>
+          </div>
+        </div>
+        <div class="persona-row">
+          <div class="persona-label">Primary fear</div>
+          <div class="persona-text">Making the wrong choice — selecting the wrong lender, wrong tenure, or wrong PQP timing — and regretting it for years.</div>
+        </div>
+        <div class="persona-row">
+          <div class="persona-label">Psychological insight</div>
+          <div class="persona-text">Regret aversion and authority bias combine here. They want to be guided by a credible expert. Educational content paired with a consultative approach wins this persona convincingly.</div>
+        </div>
+        <div class="persona-quote">"Our advisors walk you through every step. We've done this 2,000+ times."</div>
+        <div class="tags">
+          <span class="tag tag-blue">Authority bias</span>
+          <span class="tag tag-red">Regret aversion</span>
+          <span class="tag tag-amber">Social proof</span>
+        </div>
+      </div>
+
+      <div class="persona-card">
+        <div class="persona-header">
+          <div class="persona-avatar av-green">DR</div>
+          <div>
+            <div class="persona-name">The Deadline Rusher</div>
+            <div class="persona-role">COE expiring within weeks · Under pressure · Any age</div>
+          </div>
+        </div>
+        <div class="persona-row">
+          <div class="persona-label">Primary fear</div>
+          <div class="persona-text">Running out of time. Being forced to pay the $50/day penalty — or losing the car to deregistration entirely.</div>
+        </div>
+        <div class="persona-row">
+          <div class="persona-label">Psychological insight</div>
+          <div class="persona-text">Both present bias and scarcity are active. Speed is the primary decision criterion above rate or terms. They need same-day response and minimal friction above everything else.</div>
+        </div>
+        <div class="persona-quote">"Same-day assessment. We can work with your timeline — even if it's urgent."</div>
+        <div class="tags">
+          <span class="tag tag-red">Scarcity / urgency</span>
+          <span class="tag tag-blue">Present bias</span>
+          <span class="tag tag-green">Activation energy</span>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+
+  <!-- ══ SECTION 3: PSYCHOLOGY ══ -->
+  <section class="section" id="psychology">
+    <div class="section-eyebrow">Section 3</div>
+    <h2 class="section-title">Psychology Levers to Deploy</h2>
+    <p class="section-intro">Ranked by leverage — how directly each model maps to the buyer's emotional state at the moment of decision. Apply these in roughly this order: start with the high-leverage emotional drivers, then build trust, then reduce friction.</p>
+    <hr class="section-divider">
+
+    <!-- High leverage -->
+    <div class="lever-section">
+      <div class="lever-section-label">High leverage — address these first in all messaging</div>
+
+      <div class="lever-card">
+        <div class="lever-title">Loss aversion — frame around what they lose by not acting</div>
+        <div class="lever-desc">Losses feel roughly twice as painful as equivalent gains feel good (Prospect Theory). The threat of losing a beloved car, paying $50/day in penalties, or waking up one morning without transport is more motivating than any positive benefit you can articulate. Lead with the downside of inaction, not the upside of the loan.</div>
+        <div class="copy-example-label">Copy application</div>
+        <div class="copy-example">"Don't let your COE expire. Once it does, your car must be deregistered immediately — and you cannot drive it until the loan is arranged."</div>
+        <div class="tags"><span class="tag tag-red">Prospect theory</span><span class="tag tag-red">Loss aversion</span></div>
+      </div>
+
+      <div class="lever-card">
+        <div class="lever-title">Anchoring — show the cost of buying new before revealing renewal costs</div>
+        <div class="lever-desc">The first number people see heavily influences how they judge all subsequent numbers. A new Cat A car costs $200,000+. Anchoring against that figure before presenting the PQP (~$114k) makes renewal feel dramatically more affordable — even though $114k is still a large sum when considered in isolation.</div>
+        <div class="copy-example-label">Copy application</div>
+        <div class="copy-example">"A new car in Singapore costs over $200,000. Renewing your COE keeps you on the road for a fraction of that — spread over monthly instalments."</div>
+        <div class="tags"><span class="tag tag-amber">Anchoring effect</span><span class="tag tag-green">Contrast effect</span></div>
+      </div>
+
+      <div class="lever-card">
+        <div class="lever-title">Mental accounting — reframe the PQP as monthly instalments, always</div>
+        <div class="lever-desc">The same PQP spread over 84 months is psychologically a different number from the lump sum. "$86,000" triggers alarm and avoidance; "from ~$1,200/month" triggers calculation and engagement. Every headline, ad, and WhatsApp message should lead with the monthly framing — never the total PQP amount.</div>
+        <div class="copy-example-label">Copy application</div>
+        <div class="copy-example">"Renew your COE from as low as $X/month. No large upfront payment — spread the cost over up to 7 years."</div>
+        <div class="tags"><span class="tag tag-green">Mental accounting</span><span class="tag tag-blue">Framing effect</span><span class="tag tag-amber">Present bias</span></div>
+      </div>
+    </div>
+
+    <!-- Trust and authority -->
+    <div class="lever-section">
+      <div class="lever-section-label">Trust &amp; authority — essential for a $80k–$130k loan decision</div>
+
+      <div class="lever-card">
+        <div class="lever-title">Social proof — volume signals safety at a high loan quantum</div>
+        <div class="lever-desc">At this loan size, prospects need evidence that others have navigated this safely and were well-served. Testimonials from borrowers who "were in exactly the same situation" carry significantly more weight than generic five-star ratings. Specificity increases credibility.</div>
+        <div class="tags"><span class="tag tag-amber">Bandwagon effect</span><span class="tag tag-blue">Availability heuristic</span></div>
+      </div>
+
+      <div class="lever-card">
+        <div class="lever-title">Authority bias — the sgCarMart founder background is a direct automotive credibility signal</div>
+        <div class="lever-desc">Unlike generic licensed moneylenders, TBS's founders are known in the Singapore automotive market through sgCarMart. This confers category-specific authority that resonates immediately with car owners. Use it explicitly and early in COE-specific messaging — it is a differentiator competitors cannot replicate.</div>
+        <div class="tags"><span class="tag tag-green">Authority bias</span><span class="tag tag-amber">Lindy effect</span></div>
+      </div>
+
+      <div class="lever-card">
+        <div class="lever-title">Reciprocity — give value first, then make the ask</div>
+        <div class="lever-desc">A free PQP calculation, a clear "renew vs buy new" comparison guide, or a proactive WhatsApp message with PQP timing advice creates goodwill and obligation before any loan is discussed. Prospects who receive useful help first feel a natural pull toward reciprocating with their business.</div>
+        <div class="copy-example-label">Implementation example</div>
+        <div class="copy-example">"Check what your car's COE renewal would cost this month — no commitment required. Just tell us your plate number and we'll run the numbers for you."</div>
+        <div class="tags"><span class="tag tag-blue">Reciprocity principle</span><span class="tag tag-green">Foot-in-the-door</span></div>
+      </div>
+    </div>
+
+    <!-- Friction reduction -->
+    <div class="lever-section">
+      <div class="lever-section-label">Friction reduction — make the first step trivially easy</div>
+
+      <div class="lever-card">
+        <div class="lever-title">Activation energy — the enquiry must cost almost nothing</div>
+        <div class="lever-desc">Many competitors explicitly offer to handle all LTA paperwork, loan documentation, and dispatch as part of the service. TBS should make this promise equally prominent. The prospect's job is only to enquire. Every additional required step is a conversion risk, especially for the time-pressured Deadline Rusher persona.</div>
+        <div class="tags"><span class="tag tag-amber">Activation energy</span><span class="tag tag-blue">BJ Fogg model</span></div>
+      </div>
+
+      <div class="lever-card">
+        <div class="lever-title">Commitment &amp; consistency — each small "yes" makes the next step feel natural</div>
+        <div class="lever-desc">Get them to check their COE expiry date (micro-commitment), then enquire about eligibility (small commitment), then submit documents (medium commitment). Each step is consistent with the identity of someone who is "actively solving this problem" — and once that identity is established, dropping out feels inconsistent with who they are.</div>
+        <div class="copy-example-label">Funnel sequence example</div>
+        <div class="copy-example">Step 1: "When does your COE expire?" → Step 2: "Would you like us to check eligibility?" → Step 3: "Send us your IC and vehicle log card — we'll handle the rest."</div>
+        <div class="tags"><span class="tag tag-green">Commitment &amp; consistency</span><span class="tag tag-amber">Goal-gradient effect</span></div>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ══ SECTION 4: COPY ══ -->
+  <section class="section" id="copy">
+    <div class="section-eyebrow">Section 4</div>
+    <h2 class="section-title">Copy Frameworks &amp; Messaging</h2>
+    <p class="section-intro">MinLaw-compliant messaging built on psychology principles. All copy avoids rate promises, approval guarantees, and unsubstantiated superlatives. The persuasion mechanism is emotional resonance and logical framing — not product claims.</p>
+    <hr class="section-divider">
+
+    <div class="copy-block-group">
+      <div class="copy-block-header">Headline options — loss framing</div>
+      <div class="copy-item"><div class="copy-bullet"></div>"Your COE is expiring. Don't lose your car — and don't overpay to keep it."</div>
+      <div class="copy-item"><div class="copy-bullet"></div>"Miss the deadline and your car must be deregistered. We help you act in time."</div>
+      <div class="copy-item"><div class="copy-bullet"></div>"After 10 years together, your car shouldn't disappear overnight."</div>
+    </div>
+
+    <div class="copy-block-group">
+      <div class="copy-block-header">Headline options — cost reframe (anchoring + mental accounting)</div>
+      <div class="copy-item"><div class="copy-bullet"></div>"A new car in Singapore costs $200,000+. There is a smarter way to stay on the road."</div>
+      <div class="copy-item"><div class="copy-bullet"></div>"Spread your COE renewal over up to 7 years. Keep your cash flow where it belongs."</div>
+      <div class="copy-item"><div class="copy-bullet"></div>"Pay your PQP in monthly instalments — not one large lump sum."</div>
+    </div>
+
+    <div class="copy-block-group">
+      <div class="copy-block-header">Process ease + urgency (activation energy + scarcity)</div>
+      <div class="copy-item"><div class="copy-bullet"></div>"Apply at least 4–6 weeks before expiry. We handle the rest — including LTA paperwork and dispatch."</div>
+      <div class="copy-item"><div class="copy-bullet"></div>"Same-day assessment. If you are close to your deadline, we can work with your timeline."</div>
+      <div class="copy-item"><div class="copy-bullet"></div>"Check your COE expiry date. Then WhatsApp us — we will walk you through everything."</div>
+    </div>
+
+    <div class="copy-block-group">
+      <div class="copy-block-header">Trust signals (authority + social proof)</div>
+      <div class="copy-item"><div class="copy-bullet"></div>"2,000+ loans funded. Advisors with 50+ years of combined experience in Singapore's automotive finance market."</div>
+      <div class="copy-item"><div class="copy-bullet"></div>"From the team behind sgCarMart — we know Singapore's car market from the inside."</div>
+      <div class="copy-item"><div class="copy-bullet"></div>"Speak directly with a Tembusu advisor — no broker, no middleman, no added fees."</div>
+    </div>
+
+    <!-- Objections table -->
+    <h3 style="font-family:'Vollkorn',serif; font-size:17px; color:var(--charcoal); margin:28px 0 14px; font-weight:600;">Common objections &amp; recommended responses</h3>
+    <table class="obj-table">
+      <thead>
+        <tr>
+          <th class="obj-q-cell">Prospect objection</th>
+          <th class="obj-a-cell">Recommended response</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td class="obj-q-cell">"Is it worth renewing instead of buying new?"</td>
+          <td class="obj-a-cell">Renewal typically costs less than half the price of buying new, with no bidding required. If your car is in good condition, renewing preserves your cash flow while keeping you on the road — often the smarter financial move. We can help you run the numbers before you decide.</td>
+        </tr>
+        <tr>
+          <td class="obj-q-cell">"I'm not sure I'll qualify for a loan."</td>
+          <td class="obj-a-cell">Every case is assessed individually. We have helped many borrowers with non-standard income profiles and employment arrangements. The fastest way to find out is a quick chat — no commitment required.</td>
+        </tr>
+        <tr>
+          <td class="obj-q-cell">"Won't I lose my PARF rebate?"</td>
+          <td class="obj-a-cell">Yes — renewing forfeits the PARF rebate. But for most owners, the renewal cost still comes out well below the cost of replacing the vehicle. We can model this for you so you can make an informed decision.</td>
+        </tr>
+        <tr>
+          <td class="obj-q-cell">"Can I get 100% financing for the PQP?"</td>
+          <td class="obj-a-cell">Full PQP financing is available and assessed on a case-by-case basis. Our advisors will structure the loan to match your financial situation and the renewal timeline.</td>
+        </tr>
+        <tr>
+          <td class="obj-q-cell">"Is 5 years or 10 years better for me?"</td>
+          <td class="obj-a-cell">It depends on how long you intend to keep the car and your cash flow situation. A 5-year renewal costs 50% of the PQP but cannot be renewed again; a 10-year renewal allows further renewal in future. Our advisors can walk you through both scenarios.</td>
+        </tr>
+      </tbody>
+    </table>
+  </section>
+
+
+  <!-- ══ SECTION 5: FUNNEL ══ -->
+  <section class="section" id="funnel">
+    <div class="section-eyebrow">Section 5</div>
+    <h2 class="section-title">Conversion Funnel Architecture</h2>
+    <p class="section-intro">Map psychology interventions to each stage of the buyer journey — from first awareness (12+ months out) to funded loan. Urgency and emotional intensity both escalate as the deadline approaches.</p>
+    <hr class="section-divider">
+
+    <!-- Urgency bars -->
+    <div class="urgency-section">
+      <h3 style="font-family:'Vollkorn',serif; font-size:16px; color:var(--charcoal); margin-bottom:14px; font-weight:600;">Urgency &amp; conversion pressure by timeline</h3>
+      <div class="urgency-row">
+        <div class="urgency-label">12+ months out</div>
+        <div class="urgency-track"><div class="urgency-fill u-low"></div></div>
+        <div class="urgency-level lv-low">Low</div>
+      </div>
+      <div class="urgency-row">
+        <div class="urgency-label">6–12 months</div>
+        <div class="urgency-track"><div class="urgency-fill u-med"></div></div>
+        <div class="urgency-level lv-med">Med</div>
+      </div>
+      <div class="urgency-row">
+        <div class="urgency-label">3–6 months</div>
+        <div class="urgency-track"><div class="urgency-fill u-high"></div></div>
+        <div class="urgency-level lv-high">High</div>
+      </div>
+      <div class="urgency-row">
+        <div class="urgency-label">Under 6 weeks</div>
+        <div class="urgency-track"><div class="urgency-fill u-peak"></div></div>
+        <div class="urgency-level lv-peak">Peak</div>
+      </div>
+    </div>
+
+    <!-- Funnel stages -->
+    <div class="funnel-stage">
+      <div class="stage-badge">1</div>
+      <div class="stage-body">
+        <div class="stage-title">Awareness — "My COE is expiring at some point"</div>
+        <div class="stage-row"><strong>Psychology at play:</strong> Zeigarnik effect — the unresolved task sits in the back of the mind, creating low-level cognitive discomfort that makes them receptive to relevant content.</div>
+        <div class="stage-row"><strong>TBS action:</strong> SEO content targeting "COE renewal loan Singapore", retargeting ads to car owner audiences, presence on sgCarMart. Activate the mere exposure effect — be seen regularly before they are ready to act. This is the brand awareness investment that pays off at Stage 3–4.</div>
+        <div class="stage-hook">
+          <div class="copy-example-label">Content hook</div>
+          <div class="copy-example">"COE expiring soon? Here is everything Singapore car owners need to know — and the one decision that could save you thousands."</div>
+        </div>
+        <div class="tags" style="margin-top:8px"><span class="tag tag-blue">Mere exposure effect</span><span class="tag tag-green">Zeigarnik effect</span></div>
+      </div>
+    </div>
+
+    <div class="funnel-stage">
+      <div class="stage-badge">2</div>
+      <div class="stage-body">
+        <div class="stage-title">Consideration — "Should I renew or buy something new?"</div>
+        <div class="stage-row"><strong>Psychology at play:</strong> Paradox of choice and regret aversion combine to create hesitation. They need a trusted guide to simplify the decision — not more options or more information.</div>
+        <div class="stage-row"><strong>TBS action:</strong> Publish a clear "Renew vs buy new" decision guide. Offer a free WhatsApp consultation with no commitment. Provide a simple PQP cost breakdown using the monthly instalment framing. Lead with the anchoring comparison — new car cost vs renewal cost — to frame the decision correctly.</div>
+        <div class="stage-hook">
+          <div class="copy-example-label">Content hook</div>
+          <div class="copy-example">"A new car in Singapore starts at $200,000+. Here is what COE renewal actually costs — and how to decide which is right for your situation."</div>
+        </div>
+        <div class="tags" style="margin-top:8px"><span class="tag tag-amber">Anchoring</span><span class="tag tag-red">Regret aversion</span><span class="tag tag-blue">Authority bias</span></div>
+      </div>
+    </div>
+
+    <div class="funnel-stage">
+      <div class="stage-badge">3</div>
+      <div class="stage-body">
+        <div class="stage-title">Intent — "I want to renew. Which lender should I use?"</div>
+        <div class="stage-row"><strong>Psychology at play:</strong> Social proof and liking bias dominate. The prospect is comparing lenders — they want someone who feels trustworthy, knowledgeable, and aligned with their situation.</div>
+        <div class="stage-row"><strong>TBS action:</strong> Lead with 2,000+ deals funded and sgCarMart founder credibility on the landing page. Include testimonials specifically from COE renewal borrowers. Highlight the direct lender advantage (no broker fee) — at a loan quantum of $80k–$130k, this is financially meaningful and differentiating.</div>
+        <div class="stage-hook">
+          <div class="copy-example-label">Page headline</div>
+          <div class="copy-example">"2,000+ renewals funded. From the team that built sgCarMart — we know Singapore's car market from the inside."</div>
+        </div>
+        <div class="tags" style="margin-top:8px"><span class="tag tag-amber">Social proof</span><span class="tag tag-green">Authority bias</span><span class="tag tag-blue">Liking / similarity</span></div>
+      </div>
+    </div>
+
+    <div class="funnel-stage">
+      <div class="stage-badge">4</div>
+      <div class="stage-body">
+        <div class="stage-title">Enquiry — "Let me check if I qualify"</div>
+        <div class="stage-row"><strong>Psychology at play:</strong> Activation energy is the primary barrier. The first action must feel trivially small. Foot-in-the-door technique: once a small commitment is made, escalation to the full application feels consistent.</div>
+        <div class="stage-row"><strong>TBS action:</strong> WhatsApp CTA as the primary entry point. Frame it explicitly as low-commitment: "No obligation — just tell us your expiry date." Respond within 15 minutes (this is the highest-leverage conversion window in the entire funnel). First ask COE expiry date only; collect other details progressively.</div>
+        <div class="stage-hook">
+          <div class="copy-example-label">WhatsApp CTA</div>
+          <div class="copy-example">"Tell us your COE expiry date — we will take it from there. No paperwork needed yet."</div>
+        </div>
+        <div class="tags" style="margin-top:8px"><span class="tag tag-green">Activation energy</span><span class="tag tag-blue">Commitment &amp; consistency</span><span class="tag tag-amber">Foot-in-the-door</span></div>
+      </div>
+    </div>
+
+    <div class="funnel-stage">
+      <div class="stage-badge">5</div>
+      <div class="stage-body">
+        <div class="stage-title">Application &amp; approval — "Let's do this"</div>
+        <div class="stage-row"><strong>Psychology at play:</strong> Goal-gradient effect — people accelerate effort as they approach a goal. Progress signals ("Your application is 80% complete") motivate completion. Regret aversion still active — reassurance at each step that this is the right decision.</div>
+        <div class="stage-row"><strong>TBS action:</strong> Proactive status updates throughout the process. Explicitly confirm the timeline against the borrower's COE expiry date to reduce anxiety. For late-stage applicants (Deadline Rushers), prioritise speed of response above all else. The final loan confirmation should feel like a peak positive experience — this drives referrals and repeat business.</div>
+        <div class="stage-hook">
+          <div class="copy-example-label">Approval message</div>
+          <div class="copy-example">"Your COE renewal loan is approved. We will handle the LTA paperwork and dispatch — your car stays on the road."</div>
+        </div>
+        <div class="tags" style="margin-top:8px"><span class="tag tag-green">Goal-gradient effect</span><span class="tag tag-red">Regret aversion</span><span class="tag tag-blue">Peak-end rule</span></div>
+      </div>
+    </div>
+
+    <!-- Key insight callout -->
+    <div class="callout">
+      <div class="callout-label">Highest-leverage single intervention</div>
+      <div class="callout-text">The <strong>15-minute WhatsApp response</strong> after an initial enquiry is the single highest-ROI action in the entire funnel. At this stage, urgency is already elevated, the prospect has made a small commitment by reaching out, and the decision is emotionally live. Speed signals competence and care simultaneously — two of the most powerful trust builders available. Every hour of delay bleeds conversion probability. A response SLA of under 15 minutes during business hours should be treated as a non-negotiable operational standard for this product.</div>
+    </div>
+  </section>
+
+</div><!-- /doc-body -->
+
+<!-- ══ FOOTER ══ -->
+<footer class="doc-footer">
+  <img src="/mnt/project/TembusuLogoLandscapeWhite.png" alt="Tembusu Financial Services" class="footer-logo">
+  <div class="footer-text">
+    COE Renewal Loan — Marketing Psychology Playbook · April 2026<br>
+    Internal use only · Tembusu Financial Services · tembusufs.com
+  </div>
+</footer>
+
+</body>
+</html>
